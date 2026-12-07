@@ -1,0 +1,1807 @@
+kota,lokasi,luas_tanah,luas_bangunan,kamar_tidur,kamar_mandi,lantai,carport,harga
+Jakarta Selatan,Senopati,283,257,7,4,1,3,24000000000
+Bogor,Sentul City,588,750,6,6,2,6,15000000000
+Bogor,Sentul City,300,250,5,4,2,2,5800000000
+Bogor,Sentul City,133,200,4,3,1,1,2400000000
+Bogor,Sentul City,148,250,5,5,2,2,2500000000
+Bogor,Sentul City,136,80,3,2,1,1,945000000
+Jakarta Timur,Rawamangun,204,150,4,5,1,2,5500000000
+Bogor,Sentul City,105,200,3,2,2,2,1750000000
+Jakarta Utara,Kelapa Gading,636,1000,6,6,2,6,26000000000
+Jakarta Utara,Kelapa Gading,463,1200,5,7,4,5,32000000000
+Bekasi,Summarecon Bekasi,119,106,4,4,2,2,2200000000
+Jakarta Selatan,Pondok Indah,210,229,4,3,3,3,8500000000
+Bogor,Cilendek Timur,420,224,4,3,1,4,3990000000
+Bogor,Rancamaya,84,60,2,1,1,3,875000000
+Bogor,Sindang Barang,295,140,3,3,1,1,1100000000
+Bogor,Parung,192,288,5,3,2,1,1300000000
+Bogor,Tanah Sareal,150,78,3,2,1,1,1100000000
+Bekasi,Cibubur,126,156,5,2,2,1,1600000000
+Bogor,Taman Yasmin,98,200,5,4,2,1,1100000000
+Bogor,Tajur,114,107,4,4,2,1,1200000000
+Bogor,Dramaga,120,90,2,1,1,1,685000000
+Jakarta Selatan,Senopati,253,400,4,4,2,2,22000000000
+Bogor,Gunung Sindur,108,39,2,1,1,1,790000000
+Tangerang,BSD,128,99,4,4,2,1,2200000000
+Jakarta Selatan,patra kuningan,990,1800,15,15,3,5,53000000000
+Bogor,Tajur,119,280,4,3,5,2,2200000000
+Bekasi,Summarecon Bekasi,180,297,6,6,3,3,6550000000
+Jakarta Barat,Tomang,100,180,3,4,3,2,2500000000
+Jakarta Timur,Jakarta Garden City,238,300,5,3,2,4,2500000000
+Jakarta Selatan,Kebayoran Baru,454,400,4,3,2,4,11500000000
+Bogor,Sentul,140,433,7,7,3,4,4500000000
+Bogor,Kemang,213,54,2,1,1,1,1100000000
+Bogor,Cimahpar,216,135,3,3,2,2,1370000000
+Jakarta Selatan,Senopati,261,300,5,2,2,3,12900000000
+Jakarta Barat,Tomang,80,200,4,3,3,2,2350000000
+Jakarta Timur,Pulomas,160,240,5,4,2,2,4500000000
+Bogor,Sentul,310,250,5,4,2,3,3200000000
+Bogor,Sentul,1069,800,8,5,2,4,11000000000
+Jakarta Selatan,Jati Padang,167,120,3,2,1,1,2200000000
+Bogor,Sentul,220,480,6,5,4,2,3500000000
+Bogor,Cigombong,1750,750,3,4,2,4,2300000000
+Bogor,Sempur,159,256,3,3,1,2,1600000000
+Bogor,Sentul,90,180,5,3,2,1,1800000000
+Jakarta Selatan,Pondok Indah,332,290,5,4,2,3,13900000000
+Bogor,Tajur,180,88,3,2,2,1,2500000000
+Bekasi,Summarecon Bekasi,170,189,5,4,2,3,3550000000
+Bekasi,Kemang Pratama,547,800,7,7,3,6,6500000000
+Bekasi,Summarecon Bekasi,216,225,5,4,2,3,4500000000
+Bekasi,Summarecon Bekasi,268,167,5,4,2,1,5500000000
+Bekasi,Summarecon Bekasi,282,325,6,6,3,3,9500000000
+Bekasi,Kemang Pratama,538,520,10,4,3,4,4500000000
+Bekasi,Summarecon Bekasi,375,495,4,5,3,3,12000000000
+Bekasi,Bekasi Kota,142,142,3,1,2,4,1300000000
+Bekasi,Bekasi,60,60,2,1,1,2,595000000
+Bekasi,Summarecon Bekasi,180,297,5,5,3,3,6700000000
+Bekasi,Summarecon Bekasi,168,150,7,2,2,2,3500000000
+Bekasi,Summarecon Bekasi,180,200,4,4,5,3,5500000000
+Tangerang,BSD Avani,234,300,6,5,2,2,6250000000
+Tangerang,Gading Serpong,72,105,3,2,2,1,1650000000
+Tangerang,BSD Puspita Loka,180,200,4,3,2,2,3700000000
+Tangerang,BSD Giri Loka,600,617,6,7,2,8,8500000000
+Bogor,Sentul,279,200,5,5,2,3,3200000000
+Bogor,Ciomas,60,38,2,1,1,1,399000000
+Jakarta Selatan,Senopati,700,500,6,5,1,7,64000000000
+Bogor,Sentul City,162,181,4,4,2,1,4099999999
+Bogor,Sentul City,120,176,5,5,2,2,3800000000
+Bogor,Sentul City,849,400,4,3,1,4,9500000000
+Bogor,Sentul City,208,200,4,4,2,2,3800000000
+Bogor,Cibinong,262,200,10,8,2,2,1600000000
+Bogor,Sentul,905,756,6,7,3,10,13500000000
+Bogor,Sentul,208,200,4,4,2,2,3800000000
+Depok,Pangkalan Jati,118,250,4,4,3,2,3900000000
+Depok,Limo,208,150,4,2,1,1,2000000000
+Tangerang,Gading Serpong,48,58,2,2,2,1,1400000000
+Tangerang,BSD Bukit Golf,1301,815,7,12,2,6,27500000000
+Tangerang,BSD The Green,120,100,4,3,2,1,2490000000
+Tangerang,BSD Delatinos,162,140,4,3,2,2,2690000000
+Bogor,Sentul,170,150,5,4,2,1,2800000000
+Bogor,Sentul,105,160,4,2,2,1,1700000000
+Bogor,Sentul,120,59,3,2,1,1,1600000000
+Jakarta Selatan,Pondok Labu,148,150,6,6,2,2,3850000000
+Jakarta Selatan,Cirendeu,266,150,3,3,1,2,2700000000
+Tangerang,BSD Kencana Loka,121,140,5,4,2,2,2700000000
+Tangerang,Gading Serpong,140,176,4,3,2,2,3400000000
+Tangerang,BSD Giri Loka,208,120,3,2,1,1,2200000000
+Tangerang,BSD Giri Loka,528,206,6,5,2,3,6000000000
+Tangerang,BSD Giri Loka,200,240,8,6,2,3,3250000000
+Bogor,Sentul City,105,80,2,2,1,2,1300000000
+Bogor,Sentul,84,89,4,3,1,2,1300000000
+Tangerang,BSD Griya Loka,90,142,4,4,2,1,2380000000
+Tangerang,BSD Vanya Park,60,53,2,2,1,1,1230000000
+Tangerang,BSD Griya Loka,250,125,4,3,1,2,3500000000
+Tangerang,BSD Foresta,179,140,4,4,2,1,3600000000
+Tangerang,BSD The Green,144,115,4,3,2,1,2950000000
+Tangerang,BSD Griya Loka,200,150,5,4,2,2,2950000000
+Tangerang,BSD Nusaloka,70,82,3,2,2,1,1370000000
+Tangerang,BSD Nusaloka,153,110,4,3,1,1,1950000000
+Depok,Limo,98,210,3,5,3,2,1680000000
+Tangerang,Pondok Cabe,120,120,3,2,2,1,2250000000
+Depok,Pangkalan Jati,230,160,3,3,2,2,2500000000
+Tangerang,BSD Puspita Loka,240,330,6,4,2,2,3790000000
+Tangerang,BSD Taman Giri Loka,252,340,5,4,2,2,5800000000
+Bekasi,Harapan Baru,142,98,3,2,2,4,1300000000
+Tangerang,Cireundeu,109,100,4,4,2,1,2400000000
+Bekasi,Tarumajaya,192,223,5,4,2,2,4610000000
+Bekasi,Harapan Indah,180,209,5,5,2,2,4179999999
+Bekasi,Summarecon Bekasi,180,162,4,4,2,3,3650000000
+Jakarta Timur,Cipinang,266,200,3,4,2,2,5500000000
+Jakarta Utara,Kelapa Gading,504,500,5,4,2,3,22500000000
+Jakarta Utara,Kelapa Gading,153,195,4,3,5,3,4500000000
+Jakarta Timur,Rawamangun,240,300,5,4,2,2,7500000000
+Jakarta Utara,Kelapa Gading,930,900,5,4,2,4,40000000000
+Jakarta Timur,Pulomas,144,450,4,5,4,4,5750000000
+Jakarta Utara,Kelapa Gading,414,670,7,5,3,2,13600000000
+Jakarta Utara,Kelapa Gading,976,831,4,4,2,4,48000000000
+Bekasi,Jatiwarna,334,255,4,3,2,4,2500000000
+Bekasi,Jati Luhur,150,125,4,2,1,3,1700000000
+Bekasi,Kemang Pratama,180,235,4,3,2,2,2650000000
+Bekasi,Jatiwaringin,249,340,5,5,2,4,3200000000
+Jakarta Pusat,Sawah Besar,180,180,5,5,2,2,3500000000
+Tangerang,BSD The Green,375,335,5,5,2,4,6900000000
+Tangerang,BSD Griya Loka,325,260,4,4,2,2,3000000000
+Tangerang,BSD Nusaloka,130,131,4,4,2,1,2500000000
+Bogor,Bojong Gede,60,95,2,1,2,1,900000000
+Bogor,Sentul City,180,191,6,4,2,2,2500000000
+Tangerang,Alam Sutera,128,79,3,2,1,1,2500000000
+Bogor,Bogor Selatan,314,210,4,3,2,2,2000000000
+Bekasi,Summarecon Bekasi,91,100,4,3,2,2,2200000000
+Jakarta Selatan,Kebayoran Baru,339,718,1,3,3,8,23000000000
+Jakarta Selatan,Pondok Indah,210,229,5,4,2,3,8500000000
+Tangerang,BSD Taman Giri Loka,533,298,6,6,2,9,6900000000
+Jakarta Selatan,Pondok Labu,285,270,4,4,2,1,5000000000
+Jakarta Utara,Kelapa Gading,162,300,4,4,5,2,4500000000
+Bogor,Sentul City,333,280,4,4,2,2,2990000000
+Tangerang,BSD The Icon,221,354,5,6,3,2,6300000000
+Tangerang,BSD Nusaloka,152,110,4,3,1,1,1950000000
+Tangerang,Suvarna Sutera,180,250,4,3,2,2,2200000000
+Tangerang,BSD Eminent,200,300,6,5,2,3,5900000000
+Tangerang,BSD De Park,250,365,5,7,2,3,7500000000
+Tangerang,BSD Anggrek Loka,250,450,20,20,4,9,6950000000
+Tangerang,Cisauk,60,37,2,1,1,1,710000000
+Tangerang,BSD The Green,375,300,5,5,2,4,7000000000
+Tangerang,BSD Green Wich,56,45,2,1,2,1,1500000000
+Tangerang,BSD Delatinos,72,100,4,2,2,1,1800000000
+Tangerang,BSD,60,78,4,2,2,1,1900000000
+Tangerang,BSD Eminent,200,228,5,5,2,2,5000000000
+Tangerang,BSD,144,150,4,2,2,2,2800000000
+Tangerang,BSD,126,185,4,3,2,2,2700000000
+Tangerang,BSD,130,151,4,4,2,1,2500000000
+Tangerang,BSD,48,64,1,2,1,1,1150000000
+Tangerang,BSD Giri Loka,528,200,4,4,2,3,6000000000
+Tangerang,BSD City,126,100,2,2,2,2,2000000000
+Bogor,Legenda Wisata,108,138,4,4,2,2,2300000000
+Bogor,Summarecon Bogor,252,298,5,4,3,2,6850000000
+Tangerang,Gading Serpong Pondok Hijau Golf,600,478,5,4,2,5,15000000000
+Bogor,Cileungsi,160,125,3,3,5,1,2500000000
+Depok,Cinere,425,350,5,4,1,4,7500000000
+Jakarta Utara,Sunter,144,250,4,4,3,2,4000000000
+Tangerang,BSD,644,800,5,7,2,4,18500000000
+Bekasi,Jati Asih,393,400,5,5,3,2,4800000000
+Bekasi,Bekasi Barat,180,300,5,4,2,3,7500000000
+Bogor,Bogor Nirwana Residence,432,732,9,6,2,2,8500000000
+Jakarta Timur,Pulomas,556,400,6,3,1,5,14000000000
+Bekasi,Harapan Baru,90,60,2,1,1,1,900000000
+Bekasi,Kemang Pratama,116,180,3,3,2,2,1500000000
+Bekasi,Jatibening,250,470,5,5,3,3,3750000000
+Jakarta Timur,Utan Kayu,875,600,5,4,2,2,14500000000
+Jakarta Selatan,Pondok Indah,990,900,7,5,2,3,42000000000
+Bekasi,Bekasi Kota,264,122,5,3,1,2,2400000000
+Bogor,Summarecon Bogor,112,128,3,3,2,1,2300000000
+Tangerang,BSD Delatinos,200,180,6,4,2,2,3000000000
+Jakarta Selatan,Gandaria,883,428,6,6,1,4,19300000000
+Jakarta Selatan,patra kuningan,958,1794,8,6,2,12,55000000000
+Tangerang,BSD Sevilla,112,80,3,2,1,1,1750000000
+Jakarta Utara,Sunter,89,180,6,4,3,1,3200000000
+Depok,Cinere,330,190,4,3,1,2,3900000000
+Jakarta Selatan,Kebayoran Baru,454,400,7,4,3,3,14000000000
+Tangerang,BSD Eminent,120,180,4,4,2,1,2900000000
+Jakarta Selatan,Ampera,800,400,8,6,2,4,15500000000
+Jakarta Pusat,Menteng,291,300,6,4,2,2,8000000000
+Jakarta Selatan,Kebagusan,580,650,6,3,2,4,18000000000
+Jakarta Selatan,Lebak Bulus,257,300,4,4,2,2,8000000000
+Jakarta Selatan,Lebak Bulus,650,500,5,5,2,4,19000000000
+Bekasi,Cibubur,108,120,3,3,2,1,1600000000
+Tangerang,Gading Serpong,600,478,5,5,2,5,15000000000
+Tangerang,BSD,300,600,4,4,3,2,12000000000
+Tangerang,BSD,187,218,5,4,2,2,4290000000
+Tangerang,BSD,232,467,5,6,3,3,8250000000
+Tangerang,Gading Serpong,121,150,4,3,2,2,6500000000
+Tangerang,BSD Green Wich,112,144,3,3,2,2,4500000000
+Depok,Cilodong,152,221,4,5,5,1,3100000000
+Bogor,Summarecon Bogor,112,128,5,5,2,1,2350000000
+Bogor,Tanah Sareal,114,200,5,3,2,1,1300000000
+Tangerang,BSD Vanya Park,94,161,4,4,5,2,3450000000
+Bogor,Cibubur,83,120,5,3,1,2,1350000000
+Jakarta Timur,Cibubur,128,165,5,4,2,3,3200000000
+Jakarta Selatan,Lebak Bulus,480,580,5,6,2,4,12000000000
+Depok,Cinere,644,350,5,4,2,4,6250000000
+Tangerang,BSD Kencana Loka,223,180,3,3,1,1,2700000000
+Depok,Cinere,120,180,4,3,2,2,2700000000
+Tangerang,Taman Royal,206,414,5,5,3,2,3000000000
+Tangerang,BSD Kencana Loka,90,120,4,3,2,1,1950000000
+Tangerang,BSD Griya Loka,112,147,4,4,2,1,1650000000
+Tangerang,BSD Giri Loka,528,206,5,4,1,3,6000000000
+Jakarta Timur,Kota Wisata,180,214,5,5,2,3,5820000000
+Jakarta Timur,Kota Wisata,72,89,3,3,2,2,1500000000
+Tangerang,BSD Vanya Park,60,53,2,2,2,1,1100000000
+Tangerang,BSD Giri Loka,200,240,6,4,2,1,3400000000
+Bekasi,Summarecon Bekasi,170,189,5,4,2,2,3550000000
+Bogor,Babakan Madang,310,250,4,3,2,3,3200000000
+Jakarta Selatan,Cipete,250,380,6,5,3,4,12000000000
+Jakarta Utara,Kelapa Gading,126,250,3,2,3,3,5250000000
+Tangerang,BSD,180,207,5,4,2,2,4050000000
+Tangerang,Cireundeu,406,300,3,3,2,2,5800000000
+Jakarta Pusat,Bendungan Hilir,266,204,5,4,1,2,11000000000
+Jakarta Selatan,Cipete,255,200,4,2,1,1,5800000000
+Bogor,Cibinong,74,30,2,1,1,1,496000000
+Depok,Sawangan,42,82,3,3,2,1,720000000
+Depok,Cinere,205,250,2,2,2,2,4000000000
+Tangerang,BSD Kencana Loka,200,78,3,2,5,2,2250000000
+Tangerang,BSD Kencana Loka,180,200,4,4,2,2,2350000000
+Tangerang,BSD The Savia,84,110,3,3,1,1,1900000000
+Jakarta Utara,Kelapa Gading,332,269,4,4,5,4,7900000000
+Bogor,Tanah Sareal,91,120,3,2,1,2,1600000000
+Tangerang,BSD Taman Provence,83,67,2,2,1,1,1600000000
+Tangerang,Tangerang,84,50,3,1,1,1,1100000000
+Depok,Tapos,300,335,5,5,2,2,6000000000
+Jakarta Timur,Metland Menteng,150,150,3,3,2,2,2800000000
+Jakarta Pusat,Kemayoran,333,496,17,16,3,4,9000000000
+Tangerang,BSD,252,340,5,4,2,2,5800000000
+Tangerang,BSD Avani,220,265,6,3,2,2,4200000000
+Tangerang,BSD City,144,152,3,3,2,2,3700000000
+Tangerang,BSD City,112,200,3,3,2,2,2400000000
+Tangerang,Alam Sutera 2,160,209,5,5,2,2,6400000000
+Tangerang,Karawaci,90,75,4,2,1,1,1200000000
+Tangerang,BSD,112,146,4,3,2,2,3300000000
+Jakarta Selatan,Kemang,612,450,5,5,2,4,21000000000
+Jakarta Selatan,Bukit Duri,620,600,10,10,2,5,17100000000
+Jakarta Timur,Pasar Rebo,232,100,7,5,2,2,2800000000
+Tangerang,BSD Foresta,385,425,5,4,2,2,8750000000
+Tangerang,BSD Green Wich,160,150,5,5,2,2,3900000000
+Jakarta Timur,Rawamangun,90,90,3,3,1,1,2700000000
+Depok,Sawangan,500,300,5,3,2,4,2950000000
+Jakarta Selatan,Kebayoran Baru,330,320,5,4,2,2,17900000000
+Tangerang,Cisauk,60,130,2,3,2,2,1200000000
+Tangerang,BSD,84,98,3,2,2,1,2200000000
+Depok,Cinere,800,900,6,6,2,2,16000000000
+Tangerang,BSD Foresta,128,180,3,3,2,1,3500000000
+Tangerang,Cisauk,72,46,2,1,1,1,980000000
+Depok,Cinere,500,240,4,2,1,2,4000000000
+Tangerang,BSD,84,125,3,3,3,1,1950000000
+Depok,Tapos,82,64,2,2,1,1,980000000
+Jakarta Selatan,Jati Padang,325,300,6,4,2,4,7500000000
+Jakarta Selatan,Tebet,453,520,8,4,2,4,19000000000
+Jakarta Selatan,Lebak Bulus,970,400,6,4,2,2,8500000000
+Jakarta Pusat,Pejompongan,450,350,6,4,2,4,22000000000
+Jakarta Selatan,Cipete,875,350,5,3,1,4,19000000000
+Tangerang,BSD Delatinos,279,410,5,5,3,4,6500000000
+Jakarta Selatan,Cipete,1000,600,5,4,2,4,13000000000
+Tangerang,Benda,198,250,5,5,5,2,8000000000
+Depok,Cinere,2400,1000,9,6,2,8,28000000000
+Tangerang,BSD,142,200,5,4,2,2,3700000000
+Bekasi,Bintara,821,100,3,2,2,1,11000000000
+Bekasi,Jaka Sampurna,143,100,3,3,1,1,1500000000
+Jakarta Selatan,Pejaten,340,500,4,2,2,4,5000000000
+Bekasi,Grand Wisata,90,60,2,1,1,1,1200000000
+Jakarta Selatan,Mega Kuningan,800,650,5,3,2,6,64000000000
+Jakarta Selatan,Tebet,145,175,4,4,2,2,4800000000
+Tangerang,BSD The Green,153,226,6,5,2,2,3200000000
+Tangerang,BSD The Green,105,100,5,4,2,1,2200000000
+Jakarta Selatan,Cilandak,330,350,6,7,2,5,7500000000
+Tangerang,Pondok Cabe,112,70,3,3,2,2,1700000000
+Tangerang,BSD Delatinos,72,62,2,2,2,2,1500000000
+Jakarta Selatan,Duren Tiga,395,311,7,6,2,5,9450000000
+Depok,Margonda,685,400,7,5,2,6,9000000000
+Jakarta Selatan,Kebayoran Baru,580,400,12,10,2,12,11500000000
+Bogor,Tanah Sareal,185,150,5,3,3,2,1700000000
+Tangerang,BSD City,96,165,4,4,2,2,3200000000
+Depok,Cinere,340,250,3,3,2,3,4000000000
+Tangerang,Pondok Cabe,220,170,5,2,2,1,3000000000
+Jakarta Selatan,Pengadegan,900,500,6,6,2,1,18000000000
+Jakarta Selatan,Pasar Minggu,100,150,3,3,2,1,3450000000
+Jakarta Pusat,Tanah Abang,113,150,3,4,2,2,3750000000
+Jakarta Selatan,Kemang,104,313,4,4,3,2,6500000000
+Jakarta Selatan,Pesanggrahan,72,145,4,3,3,2,2680000000
+Tangerang,BSD The Green,120,260,6,5,3,2,4250000000
+Bogor,Tanah Sareal,203,45,2,1,1,1,1450000000
+Bekasi,Grand Wisata,306,440,7,4,2,4,3970000000
+Bekasi,Summarecon Bekasi,144,198,4,4,2,3,3100000000
+Jakarta Timur,Pulo Asem,170,200,2,3,2,2,4500000000
+Jakarta Timur,Cipinang Melayu,75,260,4,5,2,2,2900000000
+Jakarta Selatan,Pesanggrahan,72,145,5,4,2,2,2680000000
+Jakarta Utara,Sunter,90,130,4,4,2,1,2400000000
+Jakarta Utara,Ancol,900,650,7,3,2,6,21000000000
+Tangerang,Gading Serpong,219,110,3,2,2,2,3300000000
+Jakarta Selatan,Cilandak,982,705,5,6,2,6,24000000000
+Jakarta Utara,Pegangsaan,102,90,3,2,1,1,1650000000
+Jakarta Barat,Srengseng,225,540,5,4,2,2,6500000000
+Jakarta Barat,Joglo,288,320,5,4,2,2,7900000000
+Depok,Cinere,240,122,3,2,1,2,2700000000
+Jakarta Selatan,Cipete,470,235,3,2,1,1,11000000000
+Tangerang,Gading Serpong,72,40,2,2,1,1,890000000
+Bekasi,Babelan,60,39,2,1,1,1,950000000
+Bekasi,Harapan Indah,144,100,4,2,1,2,1500000000
+Tangerang,BSD Nusaloka,72,100,3,2,2,1,1400000000
+Tangerang,BSD The Green,288,340,8,8,2,2,5750000000
+Jakarta Selatan,Pancoran,900,500,6,5,2,1,19000000000
+Depok,Cinere,760,700,7,5,2,4,11500000000
+Depok,Cinere,530,350,4,2,2,4,10000000000
+Depok,Cinere,3940,400,4,4,1,10,40000000000
+Depok,Cinere,350,300,4,3,2,3,4300000000
+Depok,Pancoran Mas,746,400,6,3,2,3,11900000000
+Tangerang,BSD The Savia,84,107,3,3,2,2,1750000000
+Jakarta Selatan,Pondok Pinang,768,200,6,4,1,18,23000000000
+Bekasi,Summarecon Bekasi,216,225,5,4,2,3,4800000000
+Bekasi,Summarecon Bekasi,170,189,5,4,1,3,3600000000
+Bekasi,Summarecon Bekasi,214,181,5,4,2,3,4700000000
+Bogor,Rancamaya,350,290,5,6,1,3,7320000000
+Jakarta Utara,Kelapa Gading,102,180,3,3,2,2,3600000000
+Bekasi,Bekasi,65,80,2,2,1,1,650000000
+Bogor,Katulampa,72,36,2,1,1,1,650000000
+Bogor,Tanah Sareal,161,45,2,1,1,1,1350000000
+Tangerang,Cisauk,72,46,2,1,1,1,1100000000
+Tangerang,BSD Vanya Park,119,218,4,5,2,1,4150000000
+Jakarta Utara,Ancol,325,245,5,4,2,4,6900000000
+Bogor,Bantar Jati,280,220,4,3,2,1,4300000000
+Depok,Cinere,70,140,4,4,3,2,1700000000
+Tangerang,BSD Puspita Loka,375,250,5,5,2,4,6500000000
+Depok,Cinere,442,233,5,3,2,4,3600000000
+Jakarta Selatan,Ampera,147,1220,3,2,2,2,3300000000
+Bekasi,Harapan Indah,67,106,3,2,2,1,1050000000
+Jakarta Selatan,Cipete,350,265,4,4,2,1,10900000000
+Depok,Cinere,900,734,5,4,2,6,12500000000
+Bogor,Sentul City,49,96,2,2,2,1,1250000000
+Tangerang,BSD,84,85,3,2,2,2,1350000000
+Jakarta Utara,Kelapa Gading,210,180,2,2,1,3,5750000000
+Bogor,Tanah Sareal,184,153,4,4,2,2,1900000000
+Jakarta Selatan,Bangka,905,750,14,12,2,8,21900000000
+Bogor,Rancamaya,120,155,3,2,2,1,1200000000
+Depok,Cinere,310,275,5,5,3,2,3800000000
+Depok,Cimanggis,150,184,4,4,2,2,1600000000
+Jakarta Utara,Kelapa Gading,102,130,4,2,5,2,2600000000
+Tangerang,BSD Kencana Loka,84,100,3,3,2,1,1850000000
+Jakarta Timur,Pondok Kelapa,350,550,5,5,2,2,7900000000
+Jakarta Timur,Cakung,220,400,5,5,2,3,5500000000
+Jakarta Timur,Kayu Putih,528,450,3,2,1,3,12000000000
+Bogor,Bantar Jati,190,200,4,2,1,2,2800000000
+Jakarta Utara,Kelapa Gading,240,300,6,3,2,2,6500000000
+Bogor,Tanah Sareal,144,180,3,3,1,2,2000000000
+Jakarta Selatan,Cipete,307,360,4,4,2,5,15000000000
+Tangerang,BSD Delatinos,233,200,4,4,2,1,3700000000
+Jakarta Utara,Sunter,289,180,3,2,1,4,5300000000
+Jakarta Timur,Cakung,170,250,5,4,2,2,3000000000
+Jakarta Timur,Cibubur,192,112,4,4,3,2,2000000000
+Tangerang,BSD,220,285,4,4,2,3,8900000000
+Jakarta Timur,Pulo Gadung,315,381,5,5,2,4,7500000000
+Depok,Cinere,315,183,5,5,2,3,3500000000
+Jakarta Selatan,Pejaten,670,500,9,4,2,3,17000000000
+Jakarta Timur,Cipinang Melayu,491,461,4,4,1,2,6300000000
+Tangerang,BSD The Green,120,260,5,4,2,2,4400000000
+Tangerang,Gading Serpong Pondok Hijau Golf,414,414,6,6,2,4,12500000000
+Tangerang,BSD Griya Loka,250,250,4,3,1,2,3250000000
+Tangerang,BSD The Icon,133,260,4,5,3,2,2850000000
+Tangerang,BSD Foresta,234,337,5,5,2,4,8199999999
+Tangerang,BSD The Savia,137,137,4,3,2,2,1900000000
+Tangerang,BSD Nusaloka,200,288,5,3,2,3,2550000000
+Jakarta Selatan,Duren Tiga,560,440,5,5,2,9,17000000000
+Bogor,Ciomas,183,90,4,2,5,1,990000000
+Depok,Cinere,375,200,3,2,1,2,4000000000
+Tangerang,BSD The Savia,90,132,4,4,2,2,2100000000
+Tangerang,BSD Taman Provence,275,275,5,5,2,4,6500000000
+Bogor,Sentul City,84,60,2,1,1,1,880000000
+Bekasi,Pondok Gede,1100,120,7,5,2,2,8500000000
+Jakarta Barat,Permata Buana,250,600,4,4,5,3,8500000000
+Jakarta Selatan,Kuningan,1050,2500,7,10,3,4,85000000000
+Bogor,Sentul City,328,125,3,2,2,3,2590000000
+Jakarta Selatan,Cilandak,748,430,5,4,2,6,19000000000
+Jakarta Selatan,Tebet,210,420,9,7,1,1,10000000000
+Tangerang,BSD City,128,144,3,3,2,2,3200000000
+Depok,Cinere,120,115,4,4,2,2,2700000000
+Jakarta Selatan,Permata Hijau,716,250,5,3,2,5,35000000000
+Tangerang,BSD City,160,250,4,4,2,2,4200000000
+Depok,Cinere,144,120,2,1,1,1,1350000000
+Jakarta Selatan,Kebayoran Baru,1800,1200,10,8,2,12,62000000000
+Depok,Cinere,335,300,6,4,2,2,4000000000
+Jakarta Utara,Kelapa Gading,200,246,5,4,2,2,7500000000
+Bogor,Tanah Sareal,84,60,2,1,1,1,590000000
+Jakarta Barat,Green garden,470,700,7,4,2,4,8900000000
+Jakarta Selatan,Kebayoran Lama,900,700,5,5,2,4,62500000000
+Depok,Cinere,240,308,4,5,2,3,3500000000
+Jakarta Selatan,Kebayoran Baru,680,400,5,4,2,2,45000000000
+Tangerang,BSD,112,150,2,2,2,2,2200000000
+Jakarta Selatan,Cipete,316,519,6,4,2,3,23000000000
+Tangerang,BSD,80,70,2,2,2,1,2900000000
+Bekasi,Bekasi Timur,60,120,2,2,2,1,1350000000
+Jakarta Selatan,Kemang,800,380,6,4,1,4,24000000000
+Jakarta Utara,Kelapa Gading,191,230,5,4,5,2,6300000000
+Bogor,Pamoyanan,90,120,3,2,2,1,900000000
+Bogor,Sentul City,84,60,2,1,1,1,800000000
+Jakarta Utara,Sunter,537,600,7,6,2,4,12500000000
+Tangerang,BSD,98,133,4,2,1,1,1600000000
+Jakarta Selatan,Kemang,889,887,6,6,2,3,20500000000
+Jakarta Selatan,Lebak Bulus,440,600,6,4,2,4,13500000000
+Jakarta Utara,Kelapa Gading,180,240,5,4,2,2,4000000000
+Bekasi,Bekasi,105,86,3,2,2,1,850000000
+Jakarta Selatan,Lebak Bulus,800,600,6,4,2,6,16500000000
+Jakarta Selatan,Lebak Bulus,81,120,4,3,3,1,2150000000
+Jakarta Selatan,Lebak Bulus,209,380,7,5,5,4,7950000000
+Jakarta Selatan,Lebak Bulus,305,237,7,4,2,2,6500000000
+Jakarta Selatan,Lebak Bulus,144,200,5,4,2,2,5000000000
+Bogor,Babakan Pasar,618,489,15,4,1,5,4500000000
+Jakarta Utara,Ancol,718,1000,6,6,2,1,19000000000
+Jakarta Barat,Mangga Dua,136,340,4,4,5,2,5000000000
+Jakarta Barat,Mangga Dua,204,715,6,4,5,3,10000000000
+Jakarta Utara,Ancol,600,700,6,6,2,3,13500000000
+Jakarta Utara,Ancol,300,410,5,4,2,2,8000000000
+Bogor,Tanah Sareal,224,170,3,3,1,2,1800000000
+Bogor,Curug,626,306,5,5,1,3,6500000000
+Bogor,Katulampa,200,350,5,3,2,1,3250000000
+Jakarta Selatan,Ampera,883,550,8,8,2,6,21000000000
+Jakarta Selatan,Radio Dalam,917,1000,8,7,2,4,30000000000
+Tangerang,Permata Medang,66,82,4,2,2,1,1300000000
+Jakarta Selatan,Bangka,1070,1800,7,7,2,16,22000000000
+Bogor,Cibinong,800,250,6,6,2,4,4500000000
+Bogor,Tanah Sareal,180,70,5,3,2,1,2700000000
+Bogor,Ciomas,72,40,2,1,1,1,520000000
+Jakarta Utara,Pantai Indah Kapuk,120,200,5,4,2,1,4500000000
+Bogor,Cilendek Barat,220,166,4,3,2,2,3500000000
+Jakarta Timur,Duren Sawit,315,260,5,3,5,4,4500000000
+Bogor,Cibinong,130,98,5,2,2,2,1580000000
+Bogor,Cibubur,150,100,4,3,2,7,1600000000
+Bogor,Tanah Sareal,200,128,5,2,1,2,1800000000
+Jakarta Utara,Kelapa Gading,162,275,6,5,5,2,2950000000
+Jakarta Selatan,Kuningan,788,550,8,4,2,4,35000000000
+Jakarta Selatan,Lebak Bulus,308,400,6,5,2,1,12000000000
+Tangerang,Ciledug,276,220,5,3,5,2,3100000000
+Tangerang,Cisauk,84,60,2,1,1,1,925000000
+Tangerang,BSD,98,90,3,3,2,2,2500000000
+Tangerang,Gading Serpong,72,85,3,2,2,1,2300000000
+Tangerang,BSD Nusaloka,120,150,4,2,2,2,2600000000
+Jakarta Utara,Kelapa Gading,272,550,4,3,3,2,11500000000
+Tangerang,Alam Sutera,345,700,5,5,2,4,11000000000
+Bekasi,Summarecon Bekasi,70,100,2,2,2,1,2350000000
+Bogor,Cibubur,500,230,5,6,2,4,5000000000
+Bekasi,Bintara,180,150,3,2,2,1,2350000000
+Bekasi,Summarecon Bekasi,162,148,3,3,2,2,3200000000
+Bogor,Summarecon Bogor,196,175,3,3,2,2,3450000000
+Bogor,Summarecon Bogor,180,237,4,4,2,2,3500000000
+Bekasi,Bekasi Barat,94,192,4,3,2,2,950000000
+Bekasi,Narogong,70,38,2,1,1,1,400000000
+Tangerang,BSD Griya Loka,180,110,3,2,1,2,1950000000
+Bogor,Kedung Halang,198,262,4,3,2,1,1700000000
+Tangerang,BSD Puspita Loka,240,330,6,4,2,1,3790000000
+Tangerang,BSD De Park,300,300,5,5,2,3,6500000000
+Bogor,Loji,351,150,5,2,2,4,3800000000
+Jakarta Utara,Kelapa Gading,200,250,3,3,4,2,5500000000
+Jakarta Utara,Kelapa Gading,153,220,4,4,2,1,4500000000
+Tangerang,BSD Delatinos,112,90,3,2,2,1,2200000000
+Tangerang,Alam Sutera,240,200,4,2,2,3,6200000000
+Bekasi,Babelan,60,40,2,1,1,1,575000000
+Tangerang,Batu Ceper,90,102,3,2,2,2,1390000000
+Bogor,Indraprasta,126,90,4,2,2,2,2600000000
+Bogor,Bogor Nirwana Residence,205,314,8,4,2,1,3400000000
+Tangerang,BSD Taman Giri Loka,352,450,6,6,2,2,6900000000
+Bogor,Taman Yasmin,440,500,7,5,2,4,5500000000
+Tangerang,BSD Kencana Loka,200,78,4,3,1,1,1650000000
+Tangerang,BSD Taman Giri Loka,252,300,5,4,2,2,5800000000
+Tangerang,BSD,128,131,5,4,2,1,2600000000
+Jakarta Utara,Kelapa Gading,108,300,8,5,2,2,4300000000
+Jakarta Timur,Rawamangun,235,180,6,3,2,1,4700000000
+Tangerang,Tangerang,120,170,3,3,2,2,3200000000
+Tangerang,BSD The Green,235,470,6,4,2,2,5900000000
+Tangerang,Alam Sutera,105,135,4,4,2,2,4099999999
+Tangerang,BSD The Green,144,110,4,4,2,1,2600000000
+Tangerang,BSD The Green,380,329,6,4,2,2,6900000000
+Tangerang,BSD,128,180,3,3,2,1,3500000000
+Bogor,Bantar Jati,84,80,2,2,2,2,990000000
+Bogor,Tanah Sareal,200,174,6,2,2,1,1100000000
+Bogor,Duta Pakuan,202,180,5,4,2,1,3600000000
+Bogor,Cibinong,72,38,2,1,1,2,1200000000
+Bogor,Tanah Sareal,90,154,3,2,2,1,1100000000
+Jakarta Timur,Kayu Putih,513,413,4,3,2,4,12500000000
+Depok,Pancoran Mas,162,250,6,6,2,1,2800000000
+Jakarta Selatan,Ampera,973,1148,6,5,2,14,26000000000
+Jakarta Selatan,Kemang,770,568,5,5,2,4,25000000000
+Jakarta Timur,Rawamangun,131,100,3,1,1,1,2000000000
+Depok,Tapos,200,150,4,4,22,3,3000000000
+Jakarta Timur,Klender,153,152,4,3,5,1,2500000000
+Bogor,Sempur,264,180,5,3,2,3,2850000000
+Tangerang,Gading Serpong,48,56,2,2,2,1,1600000000
+Tangerang,BSD The Green,320,300,6,4,2,2,5900000000
+Bogor,Cimahpar,105,55,3,1,1,1,1050000000
+Tangerang,BSD,180,248,5,5,2,2,5000000000
+Tangerang,Gading Serpong,153,181,4,3,2,2,4500000000
+Tangerang,BSD Kencana Loka,112,147,5,4,2,2,3100000000
+Tangerang,Gading Serpong,72,120,4,2,2,1,1600000000
+Jakarta Timur,Pulomas,420,500,4,3,5,3,7000000000
+Jakarta Selatan,Lebak Bulus,290,251,4,4,2,4,8900000000
+Jakarta Utara,Sunter,88,60,3,1,1,1,1000000000
+Bogor,Cileungsi,96,76,2,1,1,1,570000000
+Depok,Cimanggis,104,58,2,2,2,1,1300000000
+Jakarta Selatan,Pondok Indah,644,442,6,4,2,6,23000000000
+Jakarta Selatan,Tanah Kusir,162,450,4,3,4,5,8500000000
+Jakarta Timur,Pulogebang,605,310,7,5,2,5,7000000000
+Jakarta Timur,Pasar Rebo,191,350,6,5,2,3,3300000000
+Jakarta Timur,Ciracas,208,206,4,4,2,2,4500000000
+Bekasi,Jatiwaringin,244,180,5,2,2,1,1750000000
+Jakarta Timur,Pondok Kelapa,230,180,3,3,2,1,4500000000
+Jakarta Utara,Kelapa Gading,180,200,5,4,2,1,5500000000
+Bekasi,Harapan Indah,165,100,3,1,1,1,1200000000
+Bekasi,Pondok Ungu,60,40,2,1,1,1,450000000
+Tangerang,BSD Neo Catalonia,112,80,3,3,2,1,1950000000
+Tangerang,BSD Vanya Park,77,53,3,2,2,1,1750000000
+Tangerang,BSD Delatinos,144,125,4,4,2,1,2550000000
+Tangerang,BSD Delatinos,323,250,5,4,2,2,4500000000
+Tangerang,BSD Giri Loka,380,323,9,5,2,2,6150000000
+Tangerang,Gading Serpong,120,101,5,4,2,1,2500000000
+Tangerang,BSD Giri Loka,240,200,5,5,2,2,3250000000
+Tangerang,BSD Giri Loka,175,265,6,5,2,2,3450000000
+Tangerang,BSD Avani,160,200,6,6,2,2,3200000000
+Jakarta Selatan,Pasar Minggu,1,1,6,6,2,10,60000000000
+Tangerang,BSD,144,173,4,4,2,3,3900000000
+Jakarta Selatan,Lebak Bulus,292,250,4,3,2,3,5000000000
+Tangerang,BSD Residence One,90,99,5,4,2,1,1800000000
+Jakarta Selatan,Lebak Bulus,250,250,3,3,2,2,5500000000
+Tangerang,BSD Puspita Loka,300,220,6,5,2,2,4000000000
+Tangerang,BSD Puspita Loka,180,250,5,4,2,2,4350000000
+Jakarta Selatan,Mampang Prapatan,396,318,6,6,2,6,5200000000
+Jakarta Selatan,Cilandak,800,650,6,6,2,4,12000000000
+Tangerang,BSD Delatinos,119,56,6,4,2,1,1650000000
+Tangerang,BSD Green Wich,60,120,3,3,3,1,1950000000
+Tangerang,BSD Nusaloka,72,102,3,3,2,2,1700000000
+Tangerang,BSD Nusaloka,98,133,6,5,2,2,2400000000
+Jakarta Timur,Cibubur,300,259,5,4,2,1,4500000000
+Tangerang,Alam Sutera,300,400,9,8,2,4,10000000000
+Jakarta Utara,Kelapa Gading,1117,564,9,5,2,4,50000000000
+Jakarta Selatan,Kebagusan,572,442,7,6,2,4,12500000000
+Jakarta Selatan,Kuningan,307,455,6,5,2,2,18000000000
+Jakarta Utara,Sunter,335,750,5,5,5,4,15000000000
+Jakarta Utara,Kelapa Gading,60,80,3,2,2,2,1900000000
+Jakarta Utara,Pademangan,216,300,4,3,2,1,4600000000
+Tangerang,BSD The Savia,107,87,3,2,2,1,2000000000
+Tangerang,BSD Telaga Golf,382,450,5,5,2,2,6250000000
+Jakarta Pusat,Tanah Abang,288,190,2,3,1,5,12700000000
+Bogor,Sentul City,105,45,2,1,1,1,790000000
+Tangerang,BSD Kencana Loka,84,110,4,3,2,2,2049999999
+Tangerang,BSD Telaga Golf,918,450,7,7,2,3,19000000000
+Tangerang,BSD Telaga Golf,1485,838,7,5,2,6,29500000000
+Jakarta Selatan,Permata Hijau,781,1350,5,4,2,9,55000000000
+Tangerang,BSD City,300,500,6,6,3,4,17500000000
+Jakarta Timur,Jakarta Garden City,90,120,4,4,2,1,1800000000
+Bekasi,Summarecon Bekasi,230,198,4,4,2,2,4500000000
+Tangerang,BSD,220,285,3,3,2,3,8900000000
+Jakarta Utara,Semper,150,225,3,3,2,2,1700000000
+Jakarta Selatan,Ragunan,900,400,6,5,2,8,25000000000
+Tangerang,BSD Provance Parkland,288,300,6,6,2,2,4800000000
+Jakarta Selatan,Cinere,450,1250,6,6,3,4,9500000000
+Tangerang,BSD,414,445,4,5,3,4,26000000000
+Jakarta Selatan,Pondok Indah,430,800,7,4,2,4,26500000000
+Bekasi,Tambun Utara,72,50,2,2,2,1,850000000
+Tangerang,BSD Griya Loka,90,70,2,2,1,1,1170000000
+Tangerang,Cikupa,119,90,2,1,1,1,1150000000
+Jakarta Selatan,Pasar Minggu,418,380,5,5,2,1,10000000000
+Jakarta Utara,Sunter,270,450,7,4,3,3,7000000000
+Tangerang,BSD,200,225,4,4,2,1,5950000000
+Bogor,Puncak,298,228,4,3,2,4,1200000000
+Jakarta Barat,Tambora,313,1250,9,9,4,6,15000000000
+Depok,Pangkalan Jati,295,292,5,6,2,1,6700000000
+Jakarta Selatan,Kebagusan,119,133,1,4,2,2,3200000000
+Bekasi,Jati Luhur,77,60,2,1,1,2,425000000
+Tangerang,BSD Giri Loka,208,100,3,2,1,2,2100000000
+Bogor,Bogor Tengah,2785,285,3,3,5,6,7800000000
+Jakarta Barat,Srengseng,123,200,3,2,2,2,2000000000
+Tangerang,BSD Vermont,300,315,5,5,2,3,7500000000
+Jakarta Utara,Semper,152,150,5,3,5,2,1550000000
+Jakarta Pusat,Cempaka Putih,625,359,5,3,1,3,9700000000
+Tangerang,BSD The Green,240,250,5,4,2,2,6500000000
+Tangerang,BSD The Green,240,250,5,4,2,2,6450000000
+Tangerang,BSD The Green,198,153,6,5,2,2,3700000000
+Tangerang,BSD The Green,315,264,4,4,2,2,6800000000
+Tangerang,BSD Avani,160,150,4,4,2,2,3300000000
+Bekasi,Jaka Sampurna,650,1100,5,6,2,4,8500000000
+Jakarta Timur,Pulomas,465,180,6,4,2,4,9900000000
+Bekasi,Harapan Indah,136,100,3,2,1,1,875000000
+Bekasi,Harapan Indah,112,100,3,3,2,1,1250000000
+Tangerang,BSD Nusaloka,120,200,7,4,3,2,2450000000
+Bekasi,Pondok Ungu,72,37,2,1,1,1,585000000
+Tangerang,Ciledug,180,150,5,4,2,1,1800000000
+Tangerang,Metro Permata,90,81,3,2,1,1,1100000000
+Jakarta Selatan,Fatmawati,90,198,5,4,2,2,4900000000
+Jakarta Selatan,Petukangan,70,116,3,3,2,2,1800000000
+Tangerang,Larangan,90,130,4,3,2,1,1550000000
+Tangerang,Karang Tengah,140,180,3,4,2,1,1600000000
+Jakarta Selatan,Jagakarsa,148,282,3,3,2,2,5850000000
+Jakarta Selatan,Tebet,335,250,4,4,2,2,10000000000
+Jakarta Barat,Puri Indah,450,600,6,4,2,4,10500000000
+Jakarta Barat,Joglo,88,96,3,2,2,1,3100000000
+Tangerang,Ciledug,63,73,2,2,1,1,990000000
+Jakarta Barat,Meruya,120,304,5,4,3,4,4250000000
+Jakarta Barat,Joglo,1000,1038,9,9,3,4,30000000000
+Jakarta Barat,Joglo,108,168,5,4,2,1,3200000000
+Jakarta Barat,Joglo,110,231,4,5,2,2,3900000000
+Tangerang,Karang Tengah,133,79,3,2,1,1,875000000
+Tangerang,Ciledug,140,200,4,4,2,2,1850000000
+Jakarta Barat,Joglo,146,169,5,4,2,1,2500000000
+Tangerang,BSD The Green,315,264,4,4,2,3,6800000000
+Tangerang,BSD Nusaloka,212,180,5,4,2,2,2650000000
+Tangerang,BSD Nusaloka,120,130,5,4,2,2,1970000000
+Tangerang,BSD Vanya Park,60,53,2,2,2,1,1250000000
+Tangerang,BSD Anggrek Loka,180,90,2,2,1,2,2500000000
+Bekasi,Summarecon Bekasi,180,300,6,5,2,2,5000000000
+Tangerang,BSD Delatinos,162,240,5,4,2,2,3500000000
+Bekasi,Summarecon Bekasi,300,323,4,4,2,3,9300000000
+Bogor,Cijeruk,297,200,5,5,2,5,2300000000
+Depok,Beji,104,190,4,2,2,1,1250000000
+Depok,Cinere,386,500,4,3,2,3,5000000000
+Depok,Cinere,456,266,4,3,2,4,5000000000
+Tangerang,BSD Delatinos,228,252,4,4,2,2,4000000000
+Tangerang,BSD The Icon,250,365,5,6,2,2,6900000000
+Jakarta Selatan,Menteng Dalam,203,320,7,4,2,2,6250000000
+Jakarta Selatan,Cipete,400,268,5,5,2,2,10900000000
+Tangerang,BSD Foresta,84,100,6,6,2,2,1600000000
+Tangerang,BSD The Green,250,200,4,4,2,2,5000000000
+Tangerang,Gading Serpong,72,60,3,1,1,1,1150000000
+Tangerang,Alam Sutera,96,70,2,1,1,1,1750000000
+Jakarta Pusat,Cempaka Putih,250,150,3,2,1,2,4500000000
+Depok,Cinere,453,361,5,5,5,2,6000000000
+Bekasi,Summarecon Bekasi,180,178,5,4,2,3,3650000000
+Tangerang,BSD Nusaloka,72,60,2,2,5,1,950000000
+Depok,Tapos,246,275,6,4,2,3,2100000000
+Jakarta Barat,Angke,171,280,5,3,3,1,5200000000
+Bekasi,Jatibening,243,70,3,2,1,1,1290000000
+Tangerang,BSD Nusaloka,160,120,4,3,2,1,2770000000
+Tangerang,BSD,120,70,2,2,1,1,1770000000
+Bogor,Legenda Wisata,108,138,4,2,2,2,2000000000
+Bogor,Kota Wisata,72,89,3,2,2,2,1500000000
+Jakarta Timur,Halim Perdana Kusuma,176,100,7,4,2,2,3200000000
+Depok,Krukut,200,162,3,3,2,2,2500000000
+Tangerang,BSD Griya Loka,251,460,6,4,2,3,4200000000
+Bekasi,Pekayon,154,200,4,2,2,2,2750000000
+Jakarta Timur,Kayu Putih,513,413,4,2,2,4,12500000000
+Depok,Cinere,120,185,3,3,2,2,2200000000
+Depok,Cinere,120,185,3,3,2,1,2200000000
+Tangerang,BSD,170,150,3,2,2,1,1950000000
+Tangerang,BSD Delatinos,162,140,5,4,2,2,2750000000
+Tangerang,BSD The Green,180,256,5,5,2,2,4600000000
+Bekasi,Tambun Utara,66,36,2,1,1,1,430000000
+Tangerang,BSD Foresta,128,100,4,4,2,1,2700000000
+Bekasi,Harapan Indah,84,54,3,2,2,1,1350000000
+Jakarta Pusat,Kemayoran,206,670,8,9,4,4,6500000000
+Bekasi,Harapan Indah,90,42,2,1,1,1,535000000
+Jakarta Selatan,Tebet,140,140,4,3,2,2,4500000000
+Jakarta Selatan,Lebak Bulus,190,180,4,3,1,1,3950000000
+Jakarta Timur,Rawamangun,210,218,15,7,2,2,6000000000
+Jakarta Utara,Pantai Indah Kapuk,1015,1200,5,6,2,8,57000000000
+Jakarta Utara,Kelapa Gading,240,600,6,6,3,5,10000000000
+Jakarta Utara,Kelapa Gading,75,75,3,1,1,1,1800000000
+Bogor,Cilendek Barat,131,80,2,1,1,1,1200000000
+Bekasi,Summarecon Bekasi,180,169,4,3,2,1,3850000000
+Bekasi,Tambun Selatan,284,200,4,2,2,5,1250000000
+Bekasi,Cikarang,210,208,3,2,2,2,550000000
+Jakarta Selatan,Pejaten,225,162,4,2,2,1,5100000000
+Jakarta Timur,Duren Sawit,147,202,4,3,2,2,3500000000
+Jakarta Selatan,Cilandak,982,705,5,5,2,6,24000000000
+Tangerang,Pagedangan,127,36,1,1,1,1,800000000
+Bogor,Baranangsiang,760,460,5,2,2,4,10900000000
+Tangerang,BSD Vanya Park,60,78,2,2,2,1,1850000000
+Tangerang,BSD Nusaloka,98,90,4,4,2,2,1350000000
+Tangerang,BSD Delatinos,72,68,2,2,2,1,1590000000
+Tangerang,BSD,801,1046,5,4,2,6,23500000000
+Tangerang,BSD Griya Loka,90,70,2,2,1,1,1150000000
+Tangerang,BSD,98,120,2,2,2,2,1490000000
+Tangerang,BSD,99,86,3,3,2,1,2000000000
+Bogor,Summarecon Bogor,144,109,2,2,2,2,3500000000
+Depok,Pangkalan Jati,90,125,4,3,2,1,2000000000
+Jakarta Utara,Kelapa Gading,504,700,4,4,2,4,35000000000
+Bekasi,Bekasi Timur,180,120,3,3,2,1,1650000000
+Jakarta Barat,Kembangan,267,366,4,3,2,2,8500000000
+Jakarta Timur,Halim Perdana Kusuma,60,75,3,2,2,2,1700000000
+Depok,Cinere,153,122,4,4,2,1,2700000000
+Jakarta Selatan,Pondok Indah,134,500,6,6,5,2,15500000000
+Jakarta Pusat,Cempaka Putih,179,130,5,3,2,10,3200000000
+Jakarta Selatan,Kuningan,800,650,4,3,2,4,58000000000
+Tangerang,BSD,60,53,2,2,2,1,1270000000
+Jakarta Selatan,Radio Dalam,307,195,5,4,2,2,9000000000
+Tangerang,Ciater,704,200,4,5,2,3,7000000000
+Jakarta Pusat,Menteng,900,600,8,6,2,2,75000000000
+Bogor,Tegallega,300,120,4,3,2,2,3000000000
+Bekasi,Harapan Indah,144,124,4,3,2,1,1650000000
+Tangerang,BSD Sevilla,112,75,2,2,2,1,2150000000
+Jakarta Utara,Ancol,275,500,6,5,3,4,10500000000
+Jakarta Selatan,Jagakarsa,72,165,3,3,2,2,2600000000
+Tangerang,Suradita,72,46,2,1,1,1,980000000
+Depok,Sukmajaya,83,102,2,1,2,1,700000000
+Bekasi,Tambun Selatan,125,100,4,3,5,1,650000000
+Bekasi,Tambun Selatan,66,80,3,1,2,1,450000000
+Tangerang,BSD The Green,300,255,5,4,2,2,5500000000
+Tangerang,BSD Giri Loka,300,250,5,4,2,2,4200000000
+Bekasi,Pedurenan,109,186,4,4,2,2,1100000000
+Bogor,Bogor Nirwana Residence,306,142,4,3,2,1,3000000000
+Tangerang,Alam Sutera,320,265,5,4,2,4,7000000000
+Tangerang,BSD Foresta,250,180,5,4,2,2,3850000000
+Tangerang,BSD The Green,300,300,5,4,2,3,6700000000
+Jakarta Selatan,Pondok Indah,627,1050,5,5,2,2,55000000000
+Tangerang,Graha Raya,60,56,2,2,2,1,1250000000
+Tangerang,BSD Nusaloka,200,118,4,3,2,1,2600000000
+Bogor,Rancamaya,282,159,3,4,2,2,3500000000
+Bekasi,Harapan Indah,108,60,3,2,2,1,1990000000
+Tangerang,BSD,136,88,3,3,2,2,2750000000
+Jakarta Pusat,Bendungan Hilir,347,500,5,5,2,3,18500000000
+Jakarta Selatan,Lebak Bulus,498,350,4,3,2,3,11000000000
+Tangerang,Alam Sutera,240,200,4,2,2,3,6000000000
+Bogor,Rancamaya,128,100,3,2,2,1,1500000000
+Bogor,Ranca Bungur,66,62,3,2,2,1,570000000
+Bogor,Katulampa,72,103,3,3,2,4,1100000000
+Jakarta Utara,Kelapa Gading,513,816,9,9,3,6,19500000000
+Tangerang,BSD Delatinos,279,450,5,5,3,3,6900000000
+Tangerang,BSD Sevilla,112,66,3,2,1,1,1950000000
+Jakarta Selatan,Pesanggrahan,117,142,4,3,3,2,4099999999
+Tangerang,BSD,240,242,5,5,2,3,9000000000
+Tangerang,BSD City,336,595,7,6,2,4,18500000000
+Tangerang,BSD Foresta,180,128,4,4,2,1,3800000000
+Bogor,Bondongan,504,1225,4,3,2,7,3700000000
+Tangerang,Graha Raya,117,30,2,1,1,2,2160000000
+Tangerang,Graha Raya,63,36,2,1,1,1,1230000000
+Tangerang,BSD Nusaloka,180,280,5,4,2,3,3800000000
+Tangerang,BSD Neo Catalonia,98,63,2,1,1,1,1300000000
+Tangerang,BSD Victoria Park Lane,180,100,3,3,2,1,2750000000
+Bogor,Tanah Sareal,140,50,2,1,1,1,1150000000
+Tangerang,BSD,105,147,7,6,3,2,3500000000
+Jakarta Utara,Kelapa Gading,157,245,3,3,3,3,5400000000
+Bekasi,Galaxy,100,100,3,2,2,1,945000000
+Tangerang,BSD Bukit Golf,801,1086,7,6,2,4,23000000000
+Tangerang,BSD The Savia,137,107,4,3,2,1,2700000000
+Tangerang,BSD Taman Giri Loka,300,380,4,4,2,2,8000000000
+Bogor,Taman Yasmin,775,500,6,6,2,6,9750000000
+Tangerang,BSD Puspita Loka,322,288,5,5,2,3,5500000000
+Jakarta Utara,Kelapa Gading,220,300,3,3,2,2,6500000000
+Tangerang,BSD Giri Loka,375,400,6,6,2,2,8000000000
+Tangerang,Alam Sutera,200,167,3,2,2,2,5500000000
+Jakarta Pusat,Menteng,1663,3200,19,19,3,20,135000000000
+Jakarta Selatan,Kemang,769,380,6,4,1,3,24000000000
+Jakarta Timur,Cakung,336,125,4,2,1,2,2300000000
+Tangerang,BSD Griya Loka,250,109,4,3,2,1,4000000000
+Bogor,Ciomas,60,150,4,2,2,1,550000000
+Depok,Cinere,1125,1620,10,6,2,2,14000000000
+Jakarta Barat,Kebon Jeruk,1563,450,5,1,2,7,30000000000
+Bogor,Bubulak,225,400,4,5,2,5,1700000000
+Jakarta Utara,Kelapa Gading,142,200,4,4,2,2,4900000000
+Bekasi,Jati Mekar,967,530,6,7,2,5,7000000000
+Jakarta Pusat,Bendungan Hilir,288,190,2,3,1,3,15500000000
+Jakarta Selatan,Antasari,992,1350,6,7,2,5,27500000000
+Jakarta Pusat,Cempaka Putih,200,300,5,4,2,1,5500000000
+Jakarta Selatan,Jagakarsa,750,520,8,5,2,13,12500000000
+Jakarta Utara,Kelapa Gading,310,325,6,5,3,3,12500000000
+Jakarta Selatan,Kebayoran Baru,500,700,5,7,3,4,50000000000
+Jakarta Utara,Kelapa Gading,312,250,6,7,1,4,20000000000
+Jakarta Selatan,Kemang,465,640,4,6,2,4,13900000000
+Jakarta Utara,Kelapa Gading,420,450,7,5,2,4,13000000000
+Tangerang,BSD City,345,445,5,5,2,6,19900000000
+Bogor,Sentul City,90,90,2,2,2,2,690000000
+Jakarta Utara,Kelapa Gading,102,230,4,3,3,2,4200000000
+Jakarta Barat,Green garden,450,300,6,4,2,3,9500000000
+Bogor,Katulampa,112,70,2,1,1,1,1200000000
+Tangerang,BSD,50,68,3,2,2,1,1250000000
+Jakarta Utara,Kelapa Gading,90,120,4,2,2,1,2600000000
+Jakarta Utara,Kelapa Gading,318,750,5,6,5,4,12900000000
+Bekasi,Summarecon Bekasi,208,236,10,10,2,4,4650000000
+Jakarta Utara,Kelapa Gading,90,120,2,2,2,1,2300000000
+Bekasi,Jati Asih,394,265,5,5,2,2,3800000000
+Bekasi,Telukpucung,150,115,3,2,2,1,1200000000
+Jakarta Selatan,Pejaten,535,400,7,4,2,6,15000000000
+Depok,Sawangan,40,84,2,1,1,1,895000000
+Tangerang,BSD,202,262,3,4,2,5,8570000000
+Tangerang,BSD City,414,445,4,5,3,4,26000000000
+Tangerang,BSD City,276,441,4,5,3,2,19500000000
+Tangerang,BSD,375,318,4,4,2,2,17000000000
+Bekasi,Summarecon Bekasi,55,55,3,3,2,2,1300000000
+Bekasi,Summarecon Bekasi,91,93,4,4,2,2,2000000000
+Tangerang,Alam Sutera,200,300,5,4,2,3,5200000000
+Jakarta Selatan,Pasar Minggu,138,200,4,1,2,2,3000000000
+Bogor,Pamoyanan,156,84,4,2,1,1,1800000000
+Bogor,Sukaraja,94,36,2,1,1,1,800000000
+Bogor,Ciparigi,192,120,4,3,2,2,1600000000
+Bogor,Mulyaharja,120,210,6,4,2,2,2200000000
+Bogor,Tanah Baru,180,80,3,2,2,2,2100000000
+Bogor,Tanah Sareal,260,316,4,3,2,2,3000000000
+Bogor,Curug Mekar,141,133,4,2,2,1,1200000000
+Jakarta Selatan,Kebayoran Baru,458,650,5,3,2,1,23500000000
+Bogor,Pabaton,548,160,3,2,2,3,4900000000
+Jakarta Barat,Cengkareng,104,180,4,2,2,2,2600000000
+Jakarta Selatan,Pondok Indah,115,170,5,4,2,2,5100000000
+Jakarta Selatan,Cinere,520,650,6,6,2,2,10000000000
+Jakarta Selatan,Cipete,931,325,6,3,2,8,22000000000
+Jakarta Selatan,Cilandak,180,180,3,3,2,2,3750000000
+Jakarta Selatan,Kebayoran Baru,230,380,3,4,2,4,14800000000
+Jakarta Selatan,Cipete,100,250,5,5,2,2,3700000000
+Bogor,Ahmadyani,255,150,4,3,2,2,3000000000
+Jakarta Selatan,Kemang,186,231,5,3,2,2,7500000000
+Jakarta Utara,Ancol,510,700,8,6,2,5,10000000000
+Jakarta Utara,Kelapa Gading,414,670,5,4,2,3,13600000000
+Bogor,Bogor Utara,1345,250,3,3,2,18,7200000000
+Tangerang,BSD Avani,144,150,3,3,2,2,2800000000
+Bekasi,Babelan,72,42,2,1,1,1,485000000
+Jakarta Utara,Kelapa Gading,102,150,4,3,2,2,3500000000
+Bogor,Legenda Wisata,60,64,3,2,2,1,1200000000
+Bekasi,Harapan Indah,120,80,3,2,2,1,950000000
+Jakarta Timur,Cipayung,90,100,4,4,2,2,2150000000
+Jakarta Pusat,Cempaka Putih,400,460,5,3,2,2,9800000000
+Depok,Sawangan,120,120,3,2,2,2,995000000
+Jakarta Selatan,Tebet,569,352,8,5,2,10,23500000000
+Jakarta Selatan,patra kuningan,494,300,4,3,2,5,22000000000
+Jakarta Selatan,Fatmawati,385,200,4,3,2,3,10000000000
+Jakarta Selatan,Kebayoran Baru,562,620,6,6,2,8,42000000000
+Jakarta Selatan,Lebak Bulus,168,280,5,5,1,3,3700000000
+Bekasi,Grand Wisata,900,551,6,5,2,8,12000000000
+Jakarta Pusat,Cempaka Putih,245,350,7,5,2,2,6500000000
+Tangerang,Cireundeu,300,150,3,3,2,4,2950000000
+Jakarta Barat,Kemanggisan,216,138,4,4,4,2,6000000000
+Depok,Cinere,282,152,5,3,1,2,4500000000
+Jakarta Timur,Pulomas,420,300,3,2,5,3,7200000000
+Jakarta Pusat,Cempaka Putih,200,150,4,3,1,2,4000000000
+Jakarta Timur,Rawamangun,156,180,4,5,2,2,2800000000
+Jakarta Pusat,Cempaka Putih,625,359,4,2,1,3,9700000000
+Jakarta Timur,Pulomas,419,350,5,5,2,4,8800000000
+Jakarta Utara,Kelapa Gading,300,450,3,4,3,2,14000000000
+Tangerang,BSD Anggrek Loka,180,89,4,2,1,2,2700000000
+Tangerang,BSD Giri Loka,375,510,6,7,2,4,10800000000
+Tangerang,BSD City,162,130,3,3,2,1,2200000000
+Bogor,Babakan Madang,120,176,5,5,2,2,3800000000
+Jakarta Selatan,Pondok Indah,216,350,5,3,2,2,9900000000
+Jakarta Selatan,Pondok Indah,316,519,4,3,2,3,21000000000
+Jakarta Selatan,Jati Padang,830,300,14,14,1,3,8500000000
+Jakarta Selatan,Jagakarsa,141,180,3,4,2,2,3820000000
+Jakarta Selatan,Kemang,200,330,4,4,2,2,8000000000
+Depok,Pangkalan Jati,204,94,5,2,2,1,1650000000
+Jakarta Selatan,Kemang,850,300,5,4,2,5,25000000000
+Jakarta Selatan,Kebayoran Baru,454,400,5,6,3,3,11500000000
+Jakarta Selatan,Lebak Bulus,290,251,3,3,2,4,7950000000
+Jakarta Selatan,Kemang,900,500,6,6,2,6,21000000000
+Depok,Cinere,1428,1200,11,10,3,12,23000000000
+Jakarta Selatan,Lebak Bulus,290,251,3,3,2,4,8000000000
+Tangerang,BSD Anggrek Loka,420,250,5,4,2,2,4300000000
+Jakarta Selatan,Pondok Indah,489,654,5,4,3,6,25000000000
+Tangerang,Cisauk,60,37,2,1,1,1,600000000
+Tangerang,Gading Serpong,121,210,4,3,2,2,6500000000
+Jakarta Utara,Sunter,180,354,6,3,4,2,4500000000
+Jakarta Selatan,Kemang,500,620,14,7,3,6,11000000000
+Tangerang,Cireundeu,380,270,5,4,2,2,6500000000
+Bekasi,Summarecon Bekasi,104,118,6,4,2,2,2510000000
+Depok,Cinere,120,140,3,3,2,1,2300000000
+Tangerang,Pondok Cabe,120,119,4,2,2,1,2500000000
+Depok,Cinere,543,400,7,5,2,4,7000000000
+Depok,Beji,8304,800,5,3,2,10,87100000000
+Bogor,Legenda Wisata,108,138,3,3,2,2,3060000000
+Tangerang,BSD Delatinos,233,200,5,5,2,2,3800000000
+Tangerang,BSD The Green,105,150,4,3,2,2,2300000000
+Tangerang,BSD Puspita Loka,300,200,6,5,2,2,4000000000
+Tangerang,BSD Nusaloka,84,89,3,2,2,1,2100000000
+Tangerang,BSD,77,80,3,2,2,1,1900000000
+Tangerang,BSD Foresta,234,300,5,5,2,2,6000000000
+Tangerang,Alam Sutera,248,500,6,5,3,6,8000000000
+Tangerang,Alam Sutera,345,700,7,7,3,4,11000000000
+Tangerang,BSD,160,110,3,2,2,1,3100000000
+Tangerang,BSD,160,230,4,4,2,2,5500000000
+Tangerang,BSD Puspita Loka,240,500,8,7,2,2,7500000000
+Tangerang,BSD,336,595,6,5,3,3,18500000000
+Tangerang,BSD The Green,240,250,5,4,2,2,6700000000
+Tangerang,Alam Sutera,200,450,5,5,3,2,6800000000
+Tangerang,Alam Sutera,204,400,4,4,2,7,7000000000
+Jakarta Selatan,Cipete,299,200,5,5,2,2,8400000000
+Bekasi,Summarecon Crown Gading,180,209,5,4,2,2,4179999999
+Tangerang,BSD The Icon,202,205,5,4,2,2,4800000000
+Jakarta Selatan,Cilandak,330,450,6,7,2,5,7900000000
+Jakarta Timur,Metland Menteng,200,185,5,4,2,2,4600000000
+Bekasi,Summarecon Crown Gading,175,123,4,3,2,2,3900000000
+Bogor,Summarecon Bogor,216,307,5,5,2,2,5500000000
+Bekasi,Harapan Indah,144,157,3,3,2,1,2450000000
+Bekasi,Summarecon Bekasi,98,90,3,1,1,1,3100000000
+Bekasi,Bekasi Barat,90,119,2,2,2,1,1100000000
+Bekasi,Bekasi,251,200,4,3,2,2,2800000000
+Jakarta Utara,Kelapa Gading,210,303,5,3,2,3,6200000000
+Jakarta Timur,Kota Wisata,98,122,5,4,2,2,2000000000
+Bekasi,Harapan Indah,126,158,4,2,2,2,1360000000
+Bekasi,Harapan Indah,162,145,4,2,2,2,1350000000
+Tangerang,BSD Griya Loka,130,150,4,4,2,2,2500000000
+Bogor,Tanah Sareal,195,100,2,2,2,1,1850000000
+Bekasi,Grand Wisata,77,77,3,2,2,2,1450000000
+Jakarta Timur,Rawamangun,1150,470,1,3,1,9,19200000000
+Bogor,Kota Wisata,200,320,3,4,2,4,3850000000
+Jakarta Selatan,Jagakarsa,96,148,5,4,2,2,2200000000
+Depok,Cinere,420,250,6,3,2,3,2800000000
+Jakarta Selatan,Kebayoran Baru,984,400,4,4,2,5,47000000000
+Tangerang,BSD,476,394,3,3,2,2,26000000000
+Bogor,Tanah Sareal,1018,500,4,3,2,6,20000000000
+Jakarta Utara,Sunter,90,140,3,1,2,2,2000000000
+Jakarta Timur,Duren Sawit,180,144,4,1,2,2,4000000000
+Jakarta Pusat,Kemayoran,48,96,2,2,2,1,2000000000
+Jakarta Selatan,Petukangan,314,214,7,5,2,2,5200000000
+Tangerang,Metro Permata,480,180,3,5,2,2,5900000000
+Jakarta Barat,Permata Buana,300,525,4,4,2,2,15500000000
+Jakarta Barat,Meruya,541,450,4,5,2,2,14000000000
+Jakarta Barat,Tomang,157,250,4,3,2,1,2900000000
+Jakarta Barat,Joglo,101,180,5,3,2,2,1650000000
+Jakarta Barat,Joglo,90,144,3,3,2,1,2900000000
+Bekasi,Bekasi Utara,210,350,3,3,2,4,2500000000
+Bekasi,Bekasi Timur,215,175,5,3,2,2,1400000000
+Bekasi,Summarecon Bekasi,162,300,7,4,3,3,5800000000
+Jakarta Selatan,Senopati,220,200,4,4,2,2,12000000000
+Depok,Cinere,124,250,5,2,2,2,2450000000
+Bogor,Cilebut,1035,700,4,3,2,4,3500000000
+Bogor,Summarecon Bogor,98,136,4,4,2,1,2520000000
+Depok,Cinere,498,385,5,3,2,4,10000000000
+Bekasi,Jatimurni,60,79,3,2,2,1,880000000
+Jakarta Timur,Cakung,168,147,5,4,2,2,4000000000
+Jakarta Utara,Kelapa Gading,180,500,6,5,5,3,6600000000
+Tangerang,BSD,140,280,5,3,2,1,3500000000
+Tangerang,BSD City,180,225,4,4,2,2,3300000000
+Tangerang,BSD City,220,250,4,3,2,1,3300000000
+Tangerang,BSD City,120,130,4,3,2,1,3700000000
+Tangerang,BSD City,128,90,3,3,2,2,2500000000
+Tangerang,BSD City,202,126,4,4,2,1,3500000000
+Tangerang,BSD City,144,260,4,3,2,2,3650000000
+Tangerang,BSD City,300,300,4,3,2,1,4350000000
+Bekasi,Babelan,60,30,2,2,1,2,500000000
+Jakarta Selatan,Gandaria,150,345,2,5,2,2,3250000000
+Tangerang,Cikupa Citra Raya,66,79,3,3,2,1,1000000000
+Bogor,Tenjo,90,36,2,1,1,1,450000000
+Tangerang,Cikupa Citra Raya,75,37,2,1,1,1,695000000
+Tangerang,BSD,160,132,3,3,2,2,4500000000
+Tangerang,BSD Delatinos,228,252,5,4,2,2,4000000000
+Tangerang,BSD City,84,105,3,1,2,1,1850000000
+Bogor,Cimahpar,90,45,2,1,1,1,670000000
+Bogor,Tajur Halang,1175,100,2,1,2,3,4900000000
+Tangerang,BSD,167,120,3,2,2,1,2500000000
+Tangerang,Gading Serpong,119,90,2,2,2,1,2200000000
+Depok,Cinere,236,235,7,5,2,3,3400000000
+Tangerang,BSD Delatinos,228,252,4,4,2,3,4000000000
+Bogor,Gunung Sindur,72,36,2,1,1,1,450000000
+Bekasi,Summarecon Bekasi,144,250,5,4,2,2,3100000000
+Tangerang,Graha Raya,135,222,5,3,2,2,2750000000
+Tangerang,BSD,84,87,3,2,2,1,1690000000
+Jakarta Barat,Daan Mogot,149,596,5,5,5,4,4500000000
+Jakarta Selatan,Kebayoran Baru,475,300,5,4,1,5,12000000000
+Tangerang,BSD,240,350,5,4,2,4,5500000000
+Jakarta Selatan,Lebak Bulus,450,450,5,6,1,4,4850000000
+Jakarta Selatan,Pondok Indah,750,630,5,5,2,4,23500000000
+Tangerang,BSD,220,417,6,5,2,4,11500000000
+Tangerang,BSD The Icon,105,140,6,2,5,2,1850000000
+Jakarta Selatan,Tanah Kusir,162,450,4,3,4,4,8500000000
+Jakarta Selatan,Pondok Indah,260,345,5,3,2,5,17500000000
+Jakarta Timur,Rawamangun,499,298,8,4,1,6,15000000000
+Jakarta Selatan,Lebak Bulus,300,500,6,5,2,4,8700000000
+Jakarta Selatan,Kebayoran Baru,1420,600,11,10,1,12,100000000000
+Jakarta Timur,Kayu Putih,320,606,5,6,3,4,12000000000
+Depok,Cinere,120,83,3,2,2,1,1950000000
+Tangerang,BSD The Green,340,300,5,3,2,2,5950000000
+Jakarta Selatan,Lebak Bulus,190,180,4,3,2,1,3600000000
+Jakarta Selatan,Lebak Bulus,250,400,4,5,3,3,6000000000
+Tangerang,BSD City,84,100,3,2,2,2,1700000000
+Tangerang,BSD City,72,66,2,2,1,1,1300000000
+Jakarta Selatan,Mega Kuningan,800,650,5,3,2,4,64000000000
+Tangerang,BSD,180,1100,3,3,2,1,2600000000
+Tangerang,BSD,77,80,3,2,2,1,2100000000
+Bekasi,Bekasi Kota,144,77,3,2,2,1,1270000000
+Jakarta Utara,Ancol,86,135,3,3,2,2,3400000000
+Depok,Cinere,428,492,5,6,2,2,7500000000
+Jakarta Selatan,Lebak Bulus,190,180,3,2,1,1,3950000000
+Depok,Cinere,500,412,8,6,2,6,3300000000
+Jakarta Selatan,Lebak Bulus,225,250,5,3,2,3,3800000000
+Tangerang,BSD Nusaloka,120,120,5,2,2,1,2850000000
+Depok,Cinere,90,70,2,2,1,1,1300000000
+Jakarta Selatan,Pesanggrahan,888,200,10,6,1,7,11000000000
+Jakarta Selatan,Mampang Prapatan,759,350,8,5,2,6,34100000000
+Tangerang,BSD The Green,180,159,5,4,2,2,3300000000
+Bekasi,Kartini,170,225,4,4,2,1,3000000000
+Jakarta Utara,Kelapa Gading,102,175,4,4,2,2,3000000000
+Bogor,Cileungsi,80,40,2,1,1,1,200000000
+Jakarta Pusat,Cempaka Putih,160,160,5,3,2,2,2200000000
+Jakarta Timur,Jatinegara,277,250,5,4,2,3,6800000000
+Tangerang,BSD Kencana Loka,162,150,5,4,2,2,2870000000
+Tangerang,BSD Castilla,128,110,3,4,2,1,2200000000
+Bekasi,Kranji,135,162,2,2,2,1,1300000000
+Depok,Cinere,275,360,6,4,2,3,3550000000
+Tangerang,BSD Giri Loka,300,250,6,5,2,2,4500000000
+Jakarta Selatan,Cinere,100,130,5,4,2,2,1550000000
+Bekasi,Jatibening,90,130,3,2,2,1,1500000000
+Tangerang,BSD De Park,375,335,7,5,2,4,8500000000
+Depok,Beji,86,199,3,2,3,2,2500000000
+Tangerang,BSD,105,110,4,3,2,1,2800000000
+Bekasi,Kota Legenda,900,668,6,7,2,4,11300000000
+Depok,Cinere,100,100,3,2,2,1,1770000000
+Tangerang,BSD City,84,85,3,2,2,2,1350000000
+Depok,Cinere,500,255,6,4,2,5,6500000000
+Jakarta Selatan,Cilandak,887,500,10,6,2,12,20000000000
+Tangerang,BSD Neo Catalonia,112,75,3,2,2,1,1950000000
+Tangerang,BSD Anggrek Loka,180,89,3,2,1,1,2700000000
+Bogor,Sukaraja,119,64,3,2,2,1,950000000
+Jakarta Timur,Cipinang,170,170,3,2,2,1,2500000000
+Jakarta Utara,Kelapa Gading,493,793,4,4,3,5,19500000000
+Tangerang,BSD City,40,45,2,1,1,1,995000000
+Depok,Cinere,200,250,4,3,2,3,3300000000
+Jakarta Barat,Daan Mogot,677,2000,9,7,2,5,55000000000
+Bekasi,Tarumajaya,140,240,4,3,2,2,1800000000
+Bekasi,Summarecon Bekasi,136,205,5,4,2,2,2650000000
+Bekasi,Summarecon Bekasi,153,149,3,3,17,2,3200000000
+Bekasi,Summarecon Bekasi,162,177,5,4,2,3,3500000000
+Bekasi,Summarecon Bekasi,180,189,4,4,2,3,3650000000
+Depok,Cimanggis,104,104,3,2,5,1,1080000000
+Jakarta Pusat,Menteng,590,900,7,7,3,4,45000000000
+Depok,Cinere,105,200,3,2,2,1,1750000000
+Tangerang,BSD Delatinos,233,233,5,5,2,2,3700000000
+Tangerang,BSD Puspita Loka,240,300,4,4,2,4,6500000000
+Bogor,Cimahpar,100,110,4,3,2,1,1700000000
+Jakarta Timur,Pulomas,150,250,5,5,5,2,4500000000
+Tangerang,BSD,193,225,7,6,3,2,8000000000
+Tangerang,BSD Delatinos,180,180,5,3,2,1,3500000000
+Depok,Pangkalan Jati,150,101,4,3,2,1,2500000000
+Jakarta Selatan,Pondok Indah,406,750,6,6,2,2,35000000000
+Jakarta Timur,Duren Sawit,500,800,10,5,2,4,11000000000
+Tangerang,BSD Eminent,105,116,4,3,2,2,2600000000
+Bekasi,Summarecon Bekasi,66,100,4,2,2,2,1790000000
+Jakarta Timur,Metland Menteng,70,98,4,2,1,2,2300000000
+Bekasi,Summarecon Crown Gading,50,93,2,2,3,1,985000000
+Bekasi,Summarecon Crown Gading,60,112,2,3,2,1,1170000000
+Depok,Cinere,97,96,3,2,2,2,1450000000
+Bogor,Dramaga,112,65,2,2,1,1,850000000
+Jakarta Utara,Kelapa Gading,377,500,6,6,2,7,10000000000
+Depok,Cinere,500,400,5,4,2,2,4700000000
+Depok,Cinere,202,93,2,3,2,2,2000000000
+Jakarta Selatan,Lebak Bulus,175,165,4,3,2,1,4250000000
+Bogor,Duta Pakuan,240,160,4,4,2,3,4500000000
+Tangerang,Cipondoh,63,86,3,2,2,1,1800000000
+Tangerang,BSD Griya Loka,159,187,6,5,2,2,3600000000
+Tangerang,BSD Kencana Loka,83,110,4,4,2,1,1750000000
+Tangerang,BSD Delatinos,72,68,3,3,2,1,1600000000
+Tangerang,BSD Foresta,112,150,4,3,2,1,2590000000
+Tangerang,Alam Sutera,392,720,5,5,2,7,13500000000
+Jakarta Selatan,Pondok Indah,160,200,3,3,2,2,6700000000
+Bekasi,Summarecon Bekasi,66,76,4,3,2,1,1850000000
+Bogor,Bogor Barat,440,200,4,2,2,3,1500000000
+Bogor,Rancamaya,180,200,3,3,2,1,2250000000
+Bogor,Ciapus,408,300,4,3,2,2,1100000000
+Bogor,Sentul City,255,450,6,5,3,5,3500000000
+Jakarta Timur,Cibubur,360,300,4,3,2,4,3400000000
+Tangerang,BSD City,80,110,3,3,2,1,1500000000
+Depok,Cinere,500,600,5,6,2,8,9000000000
+Jakarta Timur,Cakung,75,107,2,3,2,2,3000000000
+Jakarta Selatan,Mampang,330,450,8,4,2,4,6990000000
+Bogor,Pamoyanan,152,145,3,2,2,3,1650000000
+Jakarta Barat,Kedoya Utara,795,987,8,4,2,5,13500000000
+Bekasi,Narogong,60,30,2,1,1,1,508000000
+Jakarta Selatan,Kebayoran Baru,500,700,7,8,3,5,50000000000
+Jakarta Timur,Pulo Gadung,158,225,1,1,2,2,2500000000
+Jakarta Timur,Duren Sawit,153,250,6,3,2,1,3000000000
+Jakarta Utara,Tanjung Priok,912,300,4,4,5,5,12000000000
+Jakarta Timur,Cakung,75,107,3,3,2,2,3100000000
+Jakarta Timur,Cakung,75,107,4,4,2,2,3100000000
+Jakarta Utara,Pademangan,200,265,5,4,2,2,12000000000
+Jakarta Timur,Cakung,187,123,4,4,2,2,2800000000
+Jakarta Pusat,Cempaka Putih,209,150,5,2,1,2,4600000000
+Jakarta Utara,Kelapa Gading,161,252,13,13,2,4,4900000000
+Depok,Cinere,318,237,4,3,5,3,3750000000
+Jakarta Timur,Cipinang,443,394,8,5,2,7,7500000000
+Depok,Cinere,195,225,4,3,2,2,4500000000
+Jakarta Utara,Kelapa Gading,180,270,5,4,2,2,5500000000
+Jakarta Selatan,Cirendeu,552,350,5,5,3,4,6500000000
+Jakarta Selatan,Tebet,513,375,9,5,2,3,25000000000
+Jakarta Barat,Cengkareng,386,650,10,6,2,10,8500000000
+Depok,Cinere,350,300,7,5,2,3,4300000000
+Depok,Cimanggis,330,400,8,4,2,2,2900000000
+Depok,Cinere,120,180,4,4,2,1,2600000000
+Tangerang,Alam Sutera,160,110,4,2,1,1,2650000000
+Jakarta Utara,Kelapa Gading,630,550,4,4,2,4,23000000000
+Jakarta Selatan,Kemang,90,265,4,4,3,1,6400000000
+Bogor,Tanah Sareal,291,70,2,2,1,4,1800000000
+Tangerang,BSD City,90,70,2,2,2,1,1190000000
+Jakarta Selatan,Bintaro,437,344,4,5,2,7,9000000000
+Tangerang,Gading Serpong,708,1150,9,6,3,6,16000000000
+Tangerang,Alam Sutera,763,1200,6,5,2,6,26000000000
+Bogor,Baranangsiang,1045,266,4,5,2,2,11200000000
+Jakarta Utara,Pademangan,81,160,1,2,5,1,1900000000
+Bogor,Ciparigi,150,270,5,3,2,1,1400000000
+Bogor,Katulampa,90,50,2,1,1,2,950000000
+Tangerang,BSD Puspita Loka,746,800,8,4,2,2,12000000000
+Tangerang,BSD,746,800,8,4,2,2,12000000000
+Jakarta Selatan,Lebak Bulus,320,360,5,4,2,1,4600000000
+Bogor,Baranangsiang,362,500,6,6,2,3,4500000000
+Bogor,Sentul City,128,120,3,3,2,3,950000000
+Bogor,Tanah Baru,100,170,3,2,2,1,600000000
+Bogor,Babakan Madang,150,216,3,3,2,1,2300000000
+Jakarta Barat,Tomang,178,280,4,4,2,1,4500000000
+Jakarta Selatan,Pondok Indah,627,1050,7,8,2,5,59000000000
+Depok,Cinere,261,200,4,3,2,2,3200000000
+Bekasi,Summarecon Bekasi,77,95,4,4,2,1,2109999999
+Jakarta Selatan,Cipete,1084,400,5,6,2,6,39800000000
+Bogor,Ciomas,75,36,2,1,1,1,560000000
+Depok,Cinere,72,73,4,2,2,1,1150000000
+Bogor,Bantar Jati,300,254,6,4,2,4,3800000000
+Bogor,Cibinong,60,82,3,2,2,1,500000000
+Bogor,Tanah Sareal,285,146,4,3,2,2,2200000000
+Bogor,Cilendek Barat,220,227,4,2,2,3,2850000000
+Tangerang,Graha Raya,72,63,3,2,2,1,1500000000
+Jakarta Selatan,Lebak Bulus,300,450,5,5,2,3,10000000000
+Jakarta Utara,Kelapa Gading,208,180,4,3,2,2,4500000000
+Jakarta Utara,Kelapa Gading,307,350,5,4,2,4,8500000000
+Jakarta Utara,Kelapa Gading,583,1000,8,8,3,4,33000000000
+Jakarta Barat,Taman Kota,112,100,4,3,4,1,1500000000
+Jakarta Selatan,Jagakarsa,172,220,4,4,2,3,2900000000
+Depok,Cinere,182,250,4,4,2,1,2500000000
+Bekasi,Mustikajaya,94,70,3,1,1,2,450000000
+Jakarta Barat,Joglo,108,105,4,4,2,2,2500000000
+Depok,Cinere,392,150,4,3,1,2,3500000000
+Bogor,Kota Wisata,320,266,5,6,2,4,9280000000
+Bogor,Kota Wisata,162,165,3,2,2,1,3200000000
+Bekasi,Bekasi,66,76,4,2,1,1,1550000000
+Depok,Cinere,350,300,4,3,2,3,3900000000
+Bekasi,Bekasi Kota,160,216,5,5,3,2,5600000000
+Depok,Cinere,142,180,4,3,2,2,2300000000
+Jakarta Selatan,Kemang,932,1000,11,10,9,13,25000000000
+Tangerang,BSD Griya Loka,180,118,3,2,2,4,2000000000
+Jakarta Utara,Kelapa Gading,297,221,5,4,2,4,7800000000
+Jakarta Selatan,Lebak Bulus,120,270,6,6,2,2,4400000000
+Tangerang,BSD,162,228,4,4,2,2,3700000000
+Jakarta Timur,Pondok Kelapa,157,153,3,2,2,2,2500000000
+Jakarta Selatan,Antasari,500,400,4,4,2,4,14800000000
+Bekasi,Harapan Indah,200,250,5,4,2,1,3000000000
+Depok,Cinere,428,492,4,5,2,2,7500000000
+Jakarta Selatan,Cipete,250,600,4,4,2,6,17500000000
+Jakarta Selatan,Jagakarsa,189,200,3,4,2,2,4400000000
+Jakarta Selatan,Kemang,107,225,5,4,3,2,4800000000
+Jakarta Selatan,Kemang,420,520,5,4,2,4,14000000000
+Jakarta Selatan,Lebak Bulus,216,239,5,4,2,2,8449999999
+Tangerang,BSD Avani,220,265,7,5,2,2,3750000000
+Tangerang,BSD Kencana Loka,112,150,5,4,2,2,3100000000
+Jakarta Selatan,Kebayoran Baru,153,125,4,3,2,2,6250000000
+Depok,Beji,82,110,5,3,2,1,1500000000
+Jakarta Selatan,Pondok Indah,202,280,5,5,2,2,9500000000
+Bekasi,Tarumajaya,60,78,2,1,2,2,355000000
+Depok,Cinere,207,250,7,4,2,3,4500000000
+Tangerang,BSD The Green,144,200,5,3,2,2,3950000000
+Tangerang,Gading Serpong Scientia Garden,153,181,4,4,2,2,4500000000
+Tangerang,BSD The Icon,112,170,4,4,2,1,2800000000
+Tangerang,Gading Serpong,136,140,4,4,2,1,3400000000
+Tangerang,BSD Vanya Park,77,110,3,2,2,1,1700000000
+Tangerang,BSD Taman Giri Loka,434,325,6,5,2,4,8250000000
+Depok,Cinere,114,168,4,3,2,1,1950000000
+Jakarta Selatan,Tebet,1000,1500,8,6,2,10,25000000000
+Jakarta Selatan,Kemang,2585,400,4,4,1,4,45000000000
+Jakarta Selatan,Kebayoran Baru,536,400,4,3,2,4,35000000000
+Jakarta Selatan,Kebayoran Baru,626,400,5,4,2,6,65000000000
+Tangerang,Alam Sutera,160,180,4,3,2,2,4300000000
+Jakarta Selatan,Cipete,308,300,7,4,2,6,12500000000
+Jakarta Selatan,Cipete,371,200,3,3,2,2,11000000000
+Jakarta Selatan,Kebayoran Baru,347,250,3,2,2,2,24000000000
+Jakarta Selatan,Kebayoran Baru,330,400,5,4,2,2,28000000000
+Bogor,Kota Wisata,319,266,4,4,2,3,7870000000
+Bekasi,Summarecon Bekasi,77,66,3,2,2,1,1600000000
+Jakarta Utara,Sunter,100,150,4,3,2,1,2500000000
+Bekasi,Grand Wisata,200,158,4,3,2,2,4500000000
+Bogor,Bogor Selatan,165,165,5,4,5,1,900000000
+Bekasi,Jati Asih,210,120,4,1,2,1,799000000
+Tangerang,BSD Delatinos,144,125,4,3,2,2,1900000000
+Bogor,Cibinong,105,135,3,2,2,2,2100000000
+Bogor,Summarecon Bogor,126,294,5,6,3,2,4000000000
+Jakarta Selatan,Tanjung Barat,623,700,7,6,2,6,19000000000
+Jakarta Utara,Kelapa Gading,255,175,4,4,2,2,4750000000
+Jakarta Timur,Kramat Jati,1054,300,3,3,2,2,37000000000
+Bekasi,Jatimelati,120,129,6,3,2,2,1600000000
+Jakarta Utara,Kelapa Gading,1117,564,7,8,2,8,50000000000
+Jakarta Utara,Kelapa Gading,102,100,4,2,2,2,2300000000
+Jakarta Utara,Kelapa Gading,153,200,4,3,2,1,4200000000
+Jakarta Pusat,Cempaka Putih,516,529,8,5,2,4,14000000000
+Tangerang,BSD Giri Loka,528,200,3,2,2,3,6000000000
+Jakarta Selatan,Kuningan,523,1100,8,8,3,6,26500000000
+Jakarta Selatan,Tebet,634,380,6,4,2,10,16500000000
+Bekasi,Harapan Indah,200,325,5,5,3,2,4300000000
+Tangerang,BSD Vanya Park,112,118,3,3,2,2,2790000000
+Jakarta Selatan,Kemang,1029,500,5,4,2,6,25000000000
+Jakarta Timur,Citra Grand,120,130,3,2,2,1,1490000000
+Depok,Cinere,380,550,8,6,2,7,6500000000
+Jakarta Utara,Kelapa Gading,250,215,6,5,2,3,5900000000
+Depok,Pancoran Mas,90,60,2,2,2,1,700000000
+Depok,Harjamukti,226,452,4,3,2,2,3000000000
+Jakarta Utara,Rorotan,135,117,3,2,1,2,1000000000
+Bogor,Kota Wisata,125,149,3,3,2,2,3620000000
+Jakarta Barat,Tanjung Duren,63,120,4,2,3,1,1350000000
+Jakarta Selatan,Pondok Indah,210,229,4,3,2,3,9500000000
+Depok,Cinere,756,333,4,4,2,5,8000000000
+Jakarta Timur,Kota Wisata,200,267,4,4,2,3,6750000000
+Tangerang,Cireundeu,150,120,3,2,2,2,1400000000
+Bekasi,Harapan Indah,232,65,2,2,2,2,1600000000
+Bogor,Sentul City,144,200,4,3,2,2,2300000000
+Tangerang,BSD Nusaloka,180,207,5,4,2,1,4050000000
+Bogor,Bogor Tengah,72,42,2,1,1,1,700000000
+Tangerang,BSD Giri Loka,600,617,7,8,2,4,8500000000
+Tangerang,BSD Sevilla,112,85,3,2,1,2,1800000000
+Depok,Cinere,120,200,3,2,2,1,1900000000
+Bogor,Babakan Madang,84,89,3,2,2,2,1350000000
+Tangerang,BSD City,55,77,3,3,3,1,1750000000
+Jakarta Selatan,Lebak Bulus,290,251,3,3,2,4,8750000000
+Depok,Cinere,1062,412,4,3,2,4,5500000000
+Depok,Pancoran Mas,300,335,5,5,2,2,6000000000
+Depok,Tapos,200,100,3,2,2,2,2500000000
+Tangerang,BSD,112,104,3,2,2,2,2200000000
+Tangerang,BSD,126,168,3,2,2,2,3000000000
+Depok,Tapos,200,180,4,3,2,2,3000000000
+Tangerang,BSD Green Wich,112,146,4,4,2,2,3300000000
+Tangerang,BSD City,77,92,4,3,5,1,1900000000
+Bogor,Sentul City,84,45,2,1,1,1,900000000
+Depok,Tapos,180,245,5,5,2,2,3500000000
+Jakarta Selatan,Tebet,137,130,5,4,2,2,3350000000
+Bekasi,Harapan Indah,82,36,3,1,1,1,800000000
+Jakarta Selatan,Tebet,298,550,4,3,2,2,13500000000
+Depok,Cinere,87,128,3,2,2,1,1950000000
+Tangerang,BSD Nusaloka,162,130,3,3,2,2,2200000000
+Jakarta Selatan,Kebayoran Baru,401,300,6,3,2,2,24000000000
+Tangerang,Alam Sutera,102,124,5,3,2,2,3000000000
+Tangerang,BSD Avani,126,130,3,2,2,2,2500000000
+Tangerang,BSD The Icon,202,225,5,4,2,2,4600000000
+Depok,Cinere,120,200,3,2,2,1,1930000000
+Depok,Cinere,175,200,4,3,2,2,3500000000
+Depok,Pangkalan Jati,1000,500,4,3,2,4,13800000000
+Depok,Pangkalan Jati,1000,500,6,4,2,4,13800000000
+Tangerang,BSD Delatinos,250,200,5,4,2,2,4200000000
+Depok,Cinere,135,200,5,5,2,2,2650000000
+Jakarta Selatan,Lebak Bulus,200,300,7,4,2,2,4850000000
+Jakarta Selatan,Cipete,127,300,5,3,2,2,5800000000
+Depok,Cinere,300,300,4,3,2,3,4200000000
+Jakarta Selatan,Cipete,567,700,6,5,2,4,25000000000
+Jakarta Selatan,Kebayoran Baru,240,400,5,4,2,3,12000000000
+Tangerang,Cisauk,60,36,2,1,1,1,600000000
+Tangerang,BSD Nusaloka,72,66,2,2,1,1,1300000000
+Tangerang,Tangerang,128,180,3,3,2,1,3500000000
+Depok,Cinere,875,600,9,6,2,1,12000000000
+Tangerang,BSD City,60,53,2,2,2,1,1350000000
+Jakarta Selatan,Cirendeu,72,115,3,2,2,1,2200000000
+Jakarta Selatan,Setiabudi,865,365,6,3,1,4,49000000000
+Jakarta Selatan,Cirendeu,84,135,4,2,2,1,2600000000
+Tangerang,BSD The Green,180,156,5,5,2,1,3300000000
+Tangerang,BSD Delatinos,180,150,6,4,2,3,3300000000
+Jakarta Selatan,Pondok Jaya,210,350,7,2,2,2,10000000000
+Jakarta Pusat,Pejompongan,453,298,5,4,1,2,20000000000
+Tangerang,BSD,112,118,3,3,2,2,2500000000
+Jakarta Utara,Kelapa Gading,540,1000,5,6,2,4,22000000000
+Jakarta Selatan,Jagakarsa,375,523,4,3,3,5,29000000000
+Jakarta Timur,Kayu Putih,326,350,5,4,2,4,13000000000
+Tangerang,BSD City,801,1046,5,4,2,6,23500000000
+Depok,Pangkalan Jati,500,240,4,2,2,2,4000000000
+Jakarta Selatan,Manggarai,725,400,13,5,1,5,12000000000
+Tangerang,BSD,132,229,5,5,2,2,3800000000
+Bekasi,Tarumajaya,84,130,4,2,2,1,650000000
+Tangerang,BSD The Icon,105,140,3,2,2,2,1850000000
+Jakarta Selatan,Duren Tiga,277,314,4,4,2,3,7500000000
+Jakarta Timur,Rawamangun,210,218,16,6,2,4,6000000000
+Bekasi,Harapan Indah,60,39,2,1,1,2,950000000
+Depok,Cinere,490,320,5,4,1,3,4500000000
+Jakarta Selatan,Pasar Minggu,1834,500,7,7,3,6,30000000000
+Depok,Cinere,540,230,4,3,2,4,5900000000
+Jakarta Utara,Sunter,230,400,4,3,2,3,5200000000
+Jakarta Selatan,Lebak Bulus,840,700,4,5,2,10,28000000000
+Tangerang,BSD Neo Catalonia,98,88,2,2,2,1,1550000000
+Depok,Cinere,1220,673,6,6,2,8,15800000000
+Jakarta Selatan,Mampang,340,470,9,6,2,4,14000000000
+Depok,Cinere,120,83,4,3,2,1,1950000000
+Bekasi,Summarecon Bekasi,170,300,4,5,3,3,6250000000
+Jakarta Utara,Kelapa Gading,102,150,5,3,2,1,3200000000
+Tangerang,Alam Sutera,200,450,4,4,3,3,6800000000
+Jakarta Selatan,Pejaten,353,240,5,4,2,3,7450000000
+Tangerang,BSD City,112,118,3,3,2,2,2500000000
+Jakarta Selatan,Kemang,128,212,4,5,2,3,6900000000
+Depok,Pancoran Mas,72,84,3,2,2,1,1000000000
+Depok,Beji,100,100,3,3,2,1,1200000000
+Bekasi,Summarecon Bekasi,170,189,5,4,2,3,3670000000
+Tangerang,BSD Taman Provence,84,100,3,3,3,1,1990000000
+Bogor,Cijeruk,3600,1000,6,4,2,14,10000000000
+Depok,Pangkalan Jati,286,125,4,2,1,5,2200000000
+Jakarta Utara,Kelapa Gading,455,750,8,7,3,8,22000000000
+Jakarta Utara,Kelapa Gading,90,120,3,2,2,2,3000000000
+Bekasi,Rawalumbu,63,78,3,2,2,1,700000000
+Bekasi,Jati Asih,135,135,5,2,2,2,1200000000
+Jakarta Timur,Rawamangun,264,450,6,6,5,3,6900000000
+Jakarta Timur,Pulomas,342,500,4,4,2,4,10000000000
+Jakarta Utara,Sunter,119,252,5,5,3,2,4800000000
+Jakarta Utara,Pluit,516,800,5,5,2,4,17500000000
+Jakarta Utara,Kelapa Gading,628,600,4,4,3,4,25000000000
+Jakarta Utara,Kelapa Gading,392,671,4,4,3,5,17000000000
+Jakarta Utara,Kelapa Gading,152,300,5,4,3,4,3600000000
+Jakarta Utara,Kelapa Gading,636,1000,6,5,2,4,26000000000
+Jakarta Utara,Kelapa Gading,200,150,2,2,1,2,5500000000
+Tangerang,BSD Puspita Loka,300,424,7,8,2,4,6750000000
+Bogor,Rancamaya,1035,459,6,5,2,5,11000000000
+Tangerang,BSD,60,120,3,3,3,1,1950000000
+Tangerang,Alam Sutera,240,200,4,4,2,3,5000000000
+Tangerang,Modernland,250,210,5,4,2,2,4800000000
+Bogor,Kota Wisata,315,381,5,5,2,7,11000000000
+Jakarta Timur,Cakung,126,130,4,4,2,1,2300000000
+Jakarta Selatan,Lebak Bulus,222,243,3,4,2,2,5900000000
+Tangerang,BSD The Green,200,198,4,4,2,2,3350000000
+Tangerang,BSD The Icon,132,229,6,6,2,3,3800000000
+Tangerang,BSD Giri Loka,300,250,5,4,2,1,3700000000
+Bogor,Cileungsi,60,22,3,1,1,1,490000000
+Tangerang,Gading Serpong,119,90,2,2,2,2,2200000000
+Depok,Cinere,78,73,4,2,2,1,1150000000
+Bogor,Rancamaya,84,60,2,1,1,3,890000000
+Tangerang,Alam Sutera,200,380,6,4,2,3,5750000000
+Bekasi,Summarecon Bekasi,303,225,4,4,2,4,8500000000
+Jakarta Selatan,Senopati,558,339,4,4,2,5,29500000000
+Bekasi,Jatibening,126,120,3,3,1,1,1250000000
+Jakarta Pusat,Menteng,800,423,5,4,2,7,62000000000
+Jakarta Barat,Palmerah,206,670,9,8,4,5,7500000000
+Jakarta Utara,Kelapa Gading,102,294,4,3,3,2,3750000000
+Jakarta Pusat,Menteng,829,500,7,6,1,1,85000000000
+Bekasi,Harapan Indah,89,75,2,2,1,1,600000000
+Tangerang,BSD Delatinos,298,521,4,5,2,2,6900000000
+Tangerang,Alam Sutera,144,300,5,4,2,2,3900000000
+Tangerang,BSD Taman Crysant,180,242,5,5,2,2,4250000000
+Bekasi,Summarecon Bekasi,104,118,6,3,2,1,2500000000
+Jakarta Selatan,Tebet,650,400,7,6,2,4,13000000000
+Bekasi,Grand Wisata,120,60,2,2,1,2,1300000000
+Jakarta Pusat,Gambir,168,380,15,12,3,1,4250000000
+Jakarta Timur,Kayu Putih,160,160,12,4,5,1,3500000000
+Jakarta Selatan,Ampera,147,120,3,2,2,1,3300000000
+Jakarta Selatan,Pondok Indah,400,800,6,6,3,6,22000000000
+Jakarta Utara,Kelapa Gading,136,288,12,11,3,3,4800000000
+Bogor,Rancamaya,90,132,3,2,2,2,1850000000
+Bekasi,Summarecon Crown Gading,50,61,2,2,2,1,967000000
+Depok,Cinere,105,180,3,2,2,1,1750000000
+Jakarta Selatan,Kebagusan,220,260,5,5,5,3,6200000000
+Depok,Cinere,230,190,2,3,2,1,1500000000
+Tangerang,BSD City,90,46,2,1,1,1,1650000000
+Tangerang,Gading Serpong Pondok Hijau Golf,300,500,4,3,2,3,8000000000
+Tangerang,Pasar Kemis,160,84,3,2,1,1,1000000000
+Tangerang,Alam Sutera,160,400,5,5,3,2,6800000000
+Tangerang,Alam Sutera,392,720,5,5,3,3,13500000000
+Depok,Cinere,300,166,3,3,1,3,3500000000
+Jakarta Pusat,Gondangdia,722,511,5,4,2,6,75000000000
+Tangerang,BSD,200,280,4,4,2,2,5000000000
+Tangerang,BSD,208,280,4,4,2,2,6500000000
+Jakarta Utara,Kelapa Gading,90,100,3,2,5,1,2250000000
+Bogor,Ciomas,163,133,3,1,2,1,1200000000
+Tangerang,BSD City,345,445,6,6,2,4,19900000000
+Tangerang,BSD,180,200,3,4,2,1,2600000000
+Tangerang,Sutera Onix Alam Sutera,240,700,7,7,3,4,13200000000
+Tangerang,Sutera Sitara Alam Sutera,392,720,6,6,2,8,15000000000
+Tangerang,Sutera Sitara Alam Sutera,358,700,6,6,2,4,12200000000
+Tangerang,Gading Serpong Pondok Hijau Golf,414,600,6,5,2,4,12900000000
+Jakarta Selatan,Lebak Bulus,180,290,4,5,2,2,7300000000
+Jakarta Utara,Muara Karang,170,150,2,1,2,2,4700000000
+Jakarta Selatan,Radio Dalam,374,255,3,3,2,2,11500000000
+Tangerang,BSD Alegria,90,90,4,3,2,1,1900000000
+Bekasi,Cikarang,60,58,3,2,2,1,800000000
+Jakarta Selatan,Kebayoran Baru,420,840,5,4,2,3,20000000000
+Tangerang,BSD Nusaloka,195,175,4,3,2,2,2650000000
+Tangerang,BSD,120,165,4,5,2,2,4000000000
+Bekasi,Kayuringin Jaya,300,250,6,4,2,2,3500000000
+Bogor,Citeureup,198,162,4,2,2,1,675000000
+Jakarta Utara,Kelapa Gading,631,500,5,6,2,4,18000000000
+Tangerang,BSD,176,110,4,2,1,1,2700000000
+Jakarta Timur,Cakung,98,115,3,3,2,2,2900000000
+Tangerang,Lippo Karawaci,220,135,3,2,2,3,2100000000
+Tangerang,BSD,343,485,4,4,2,2,11800000000
+Jakarta Selatan,Pondok Indah,500,650,7,6,3,7,22500000000
+Jakarta Utara,Pantai Indah Kapuk 2,80,105,3,2,2,2,2950000000
+Bogor,Bondongan,346,300,5,3,2,2,3500000000
+Depok,Cinere,169,200,3,3,2,1,2700000000
+Depok,Cinere,169,200,3,3,2,1,3500000000
+Jakarta Selatan,Cilandak,1317,600,7,6,2,7,15000000000
+Tangerang,Alam Sutera,350,400,5,4,2,4,8900000000
+Depok,Cinere,205,250,5,4,2,2,3700000000
+Jakarta Selatan,Kemang,90,265,4,4,3,1,5000000000
+Bekasi,Galaxy,313,189,4,3,1,1,2500000000
+Jakarta Utara,Pantai Indah Kapuk,240,600,6,5,5,2,16000000000
+Jakarta Selatan,Cipete,916,356,6,4,2,2,15100000000
+Bogor,Rancamaya,240,200,3,5,2,4,6500000000
+Jakarta Selatan,Lebak Bulus,2570,400,8,6,2,4,37000000000
+Tangerang,BSD City,153,279,5,6,2,2,8500000000
+Bogor,Baranangsiang,268,193,5,4,2,2,3500000000
+Jakarta Selatan,Lebak Bulus,130,200,5,3,2,2,3500000000
+Tangerang,Gading Serpong,213,201,5,4,2,1,5600000000
+Jakarta Selatan,Pondok Indah,257,350,6,5,2,2,12500000000
+Depok,Pangkalan Jati,111,195,6,4,3,3,3800000000
+Bogor,Cilendek Barat,395,200,5,4,2,3,3800000000
+Jakarta Utara,Sunter,170,290,4,4,5,2,4500000000
+Jakarta Selatan,Lebak Bulus,226,185,5,5,2,2,3250000000
+Jakarta Selatan,Permata Hijau,597,450,9,6,3,6,25000000000
+Tangerang,BSD Nusaloka,98,77,2,2,2,1,1600000000
+Tangerang,BSD City,98,77,2,2,2,1,1600000000
+Tangerang,BSD City,98,120,2,2,2,1,1500000000
+Tangerang,BSD City,708,1150,9,6,3,4,16500000000
+Tangerang,BSD,90,132,4,4,2,2,2150000000
+Jakarta Selatan,Jagakarsa,200,550,6,4,4,4,8500000000
+Tangerang,BSD City,801,1046,5,4,2,3,23500000000
+Jakarta Utara,Kelapa Gading,102,144,4,5,2,2,3200000000
+Jakarta Selatan,Permata Hijau,1381,1000,8,7,2,10,85000000000
+Bogor,Katulampa,300,300,5,4,2,3,2500000000
+Bogor,Rancamaya,226,120,3,2,2,1,1800000000
+Jakarta Utara,Sunter,1040,1265,6,4,2,4,30000000000
+Bogor,Sindang Barang,700,600,5,4,2,4,4890000000
+Bogor,Tanah Sareal,91,91,2,1,1,1,875000000
+Bogor,Pamoyanan,90,60,2,1,1,1,615000000
+Bogor,Bantar Jati,230,165,3,3,2,2,3200000000
+Bogor,Baranangsiang,465,226,4,3,2,3,4500000000
+Bogor,Tajur Halang,120,90,2,2,2,1,650000000
+Tangerang,Cireundeu,237,125,4,3,2,2,2350000000
+Jakarta Selatan,Jagakarsa,500,300,6,5,2,2,7500000000
+Depok,Cinere,484,430,5,6,1,2,6000000000
+Jakarta Selatan,Ciganjur,144,154,4,3,2,2,2900000000
+Depok,Cinere,422,350,8,4,2,4,5000000000
+Jakarta Selatan,Lebak Bulus,200,350,5,5,2,4,4950000000
+Depok,Cinere,285,180,5,5,2,1,4500000000
+Jakarta Selatan,Pondok Indah,264,603,7,7,5,2,18500000000
+Jakarta Utara,Kelapa Gading,180,200,4,3,2,2,9800000000
+Jakarta Timur,Pondok Kelapa,350,550,5,5,2,4,7900000000
+Jakarta Timur,Pulo Gadung,322,200,8,5,2,3,6500000000
+Jakarta Utara,Kelapa Gading,333,777,7,5,4,4,19000000000
+Jakarta Utara,Kelapa Gading,90,250,5,4,2,2,3600000000
+Jakarta Utara,Kelapa Gading,187,350,4,4,2,4,7100000000
+Tangerang,BSD Nusaloka,98,130,4,4,2,2,2570000000
+Tangerang,BSD Delatinos,117,75,5,2,2,1,1550000000
+Jakarta Selatan,Cipete,705,603,5,3,2,6,39000000000
+Depok,Pangkalan Jati,480,225,3,2,2,1,4900000000
+Tangerang,BSD The Icon,221,354,6,6,2,2,6300000000
+Tangerang,BSD Nusaloka,152,120,4,2,1,2,1950000000
+Tangerang,BSD City,55,99,2,2,2,2,1600000000
+Depok,Cinere,324,324,4,2,2,1,4900000000
+Depok,Limo,103,61,2,1,1,1,985000000
+Tangerang,BSD Kencana Loka,174,230,5,4,2,2,4500000000
+Tangerang,BSD Griya Loka,180,210,5,4,2,2,3750000000
+Jakarta Selatan,Lebak Bulus,270,250,4,3,2,3,7000000000
+Tangerang,BSD Kencana Loka,112,80,3,2,1,2,1750000000
+Tangerang,BSD Nusaloka,180,207,5,4,2,2,4050000000
+Depok,Limo,208,150,4,2,1,2,2000000000
+Jakarta Selatan,Kemang,932,1000,10,9,4,13,24500000000
+Bogor,Sindang Barang,180,90,3,3,2,1,1300000000
+Tangerang,Lippo Karawaci,200,200,4,4,2,2,4000000000
+Jakarta Timur,Cipayung,192,200,5,4,2,2,2500000000
+Bekasi,Bekasi Utara,60,40,2,2,1,1,560000000
+Bogor,Kota Wisata,240,435,5,6,3,4,8550000000
+Tangerang,Poris,77,160,3,3,3,1,1550000000
+Tangerang,Gading Serpong,84,105,3,2,2,2,1950000000
+Depok,Bojong Sari,98,140,5,2,5,1,945000000
+Jakarta Timur,Rawamangun,240,240,4,3,2,2,7500000000
+Tangerang,BSD Anggrek Loka,240,450,20,21,4,9,6500000000
+Tangerang,BSD Anggrek Loka,432,210,17,10,2,10,8500000000
+Jakarta Utara,Kelapa Gading,300,450,3,5,2,5,9900000000
+Jakarta Barat,Cengkareng,60,120,3,3,3,1,1500000000
+Tangerang,BSD Residence One,90,130,3,3,2,2,1900000000
+Bogor,Bogor Utara,500,300,6,5,2,4,15000000000
+Bekasi,Jaka Sampurna,102,153,4,3,2,2,2300000000
+Jakarta Utara,Pademangan,120,480,4,5,3,4,6000000000
+Bekasi,Pondok Ungu,60,40,2,1,1,1,340000000
+Jakarta Pusat,Cempaka Putih,392,600,7,5,5,3,16000000000
+Depok,Cinere,386,500,4,3,3,3,5000000000
+Jakarta Utara,Kelapa Gading,90,200,4,3,3,2,2800000000
+Jakarta Timur,Cakung,220,400,4,3,2,3,4800000000
+Jakarta Selatan,Cilandak,1135,550,7,5,2,6,10000000000
+Jakarta Utara,Kelapa Gading,153,195,5,4,5,2,4500000000
+Jakarta Timur,Kota Wisata,390,548,5,6,3,5,14400000000
+Depok,Cinere,120,140,4,4,2,1,2300000000
+Bekasi,Jatiwaringin,707,350,6,4,2,4,5300000000
+Jakarta Timur,Pondok Bambu,252,219,4,5,1,1,5500000000
+Depok,Cinere,120,140,5,5,2,1,2300000000
+Tangerang,Sepatan,105,100,2,2,2,1,1100000000
+Bekasi,Pondok Gede,200,350,5,4,3,5,4500000000
+Bekasi,Bekasi Barat,75,103,3,2,2,1,1700000000
+Tangerang,BSD Puspita Loka,240,200,7,6,2,2,3400000000
+Tangerang,Gading Serpong,87,120,4,2,2,1,2200000000
+Bekasi,Summarecon Bekasi,162,180,3,3,2,2,3200000000
+Depok,Pancoran Mas,300,200,5,3,2,1,4200000000
+Tangerang,BSD City,60,70,3,2,2,1,1300000000
+Bekasi,Summarecon Bekasi,272,310,4,4,3,2,7700000000
+Bekasi,Summarecon Bekasi,162,208,5,5,2,3,3950000000
+Bogor,Ciomas,112,50,4,2,2,1,600000000
+Jakarta Selatan,Lebak Bulus,108,110,3,3,2,1,3350000000
+Tangerang,BSD De Park,250,365,5,7,2,2,7500000000
+Tangerang,Alam Sutera 2,160,300,4,4,2,2,5500000000
+Depok,Cinere,423,222,6,3,2,3,4900000000
+Tangerang,BSD The Icon,227,320,5,4,2,2,5300000000
+Tangerang,BSD Puspita Loka,240,200,5,3,2,2,3500000000
+Tangerang,BSD Foresta,234,340,6,6,2,3,7000000000
+Tangerang,BSD,256,350,4,5,2,2,6950000000
+Tangerang,Alam Sutera,392,720,5,6,2,10,13500000000
+Tangerang,Alam Sutera,108,195,5,4,3,2,4750000000
+Tangerang,BSD,153,262,4,4,3,3,12000000000
+Tangerang,Alam Sutera,830,250,4,4,2,2,15000000000
+Tangerang,BSD,200,240,7,5,2,1,3400000000
+Tangerang,BSD Nusaloka,158,250,4,4,2,2,2500000000
+Tangerang,BSD Eminent,200,228,5,5,2,2,5500000000
+Tangerang,Alam Sutera,128,188,4,3,2,2,3100000000
+Bekasi,Bekasi Barat,250,400,5,6,2,2,3400000000
+Bogor,Pakuan,430,350,13,8,2,4,5500000000
+Bekasi,Perwira,78,156,3,2,2,1,750000000
+Depok,Cinere,375,575,5,3,2,4,7500000000
+Bogor,Ciomas,146,73,3,2,2,1,985000000
+Jakarta Utara,Kelapa Gading,552,1311,6,4,2,4,13500000000
+Jakarta Utara,Kelapa Gading,220,216,4,4,2,2,6700000000
+Jakarta Utara,Kelapa Gading,180,200,5,4,2,3,5500000000
+Jakarta Utara,Kelapa Gading,102,120,5,4,2,2,2900000000
+Bogor,Cilebut,60,45,2,1,1,1,375000000
+Jakarta Pusat,Gunung Sahari,100,250,5,4,5,1,2500000000
+Tangerang,BSD Foresta,234,340,5,7,2,3,7000000000
+Tangerang,BSD The Green,144,100,4,4,2,1,2600000000
+Jakarta Selatan,Cilandak,407,400,8,6,2,2,8800000000
+Tangerang,BSD Delatinos,119,115,5,3,2,1,1770000000
+Tangerang,BSD Green Wich,77,80,3,2,2,1,1750000000
+Jakarta Selatan,Kebayoran Baru,338,810,4,4,4,6,48000000000
+Bogor,Cibinong,85,56,3,2,2,1,720000000
+Tangerang,BSD Green Wich,55,77,4,4,2,1,1750000000
+Tangerang,BSD The Icon,90,80,3,2,1,2,1370000000
+Depok,Limo,1062,412,4,3,2,4,4900000000
+Bogor,Citeureup,228,108,4,3,2,1,3800000000
+Jakarta Selatan,Jagakarsa,1105,1126,14,12,3,8,10500000000
+Jakarta Selatan,Kuningan,1268,1000,12,7,2,6,140000000000
+Tangerang,Citra Garden Serpong,50,28,2,1,1,1,850000000
+Jakarta Timur,Cipayung,192,200,5,3,2,2,2500000000
+Tangerang,BSD The Green,198,153,5,4,2,3,3700000000
+Jakarta Utara,Kelapa Gading,187,360,5,4,2,3,7250000000
+Jakarta Barat,Puri Indah,480,1000,8,7,4,7,25000000000
+Jakarta Timur,Pulomas,419,350,5,5,2,7,8800000000
+Jakarta Selatan,Tebet,620,600,11,9,2,7,17400000000
+Depok,Cinere,99,88,3,3,2,2,1500000000
+Tangerang,Cikupa,54,124,3,2,2,1,950000000
+Tangerang,BSD Sevilla,72,72,2,2,2,2,1600000000
+Tangerang,BSD The Savia,84,100,3,2,2,1,1850000000
+Tangerang,BSD Taman Provence,83,67,2,2,2,1,1600000000
+Tangerang,BSD City,90,132,4,4,2,2,2100000000
+Tangerang,BSD,98,137,4,4,2,2,3480000000
+Tangerang,BSD Neo Catalonia,98,120,2,2,2,2,1600000000
+Tangerang,BSD Eminent,96,102,4,4,2,1,2100000000
+Tangerang,BSD,96,116,4,4,2,1,3200000000
+Tangerang,Cireundeu,200,215,5,3,2,2,2700000000
+Tangerang,Sepatan,220,130,5,2,2,1,1500000000
+Depok,Cinere,380,150,3,3,2,2,3200000000
+Bogor,Babakan,380,400,5,2,2,3,4400000000
+Tangerang,BSD,83,120,3,3,2,2,1100000000
+Tangerang,Gading Serpong,180,313,5,6,2,2,9780000000
+Tangerang,Gading Serpong,162,278,5,6,2,2,8750000000
+Tangerang,Gading Serpong,128,226,4,5,2,2,6960000000
+Tangerang,BSD The Green,180,156,4,4,2,1,3300000000
+Jakarta Selatan,Senopati,261,300,5,2,2,2,12900000000
+Tangerang,BSD Sevilla,72,62,2,2,2,1,1600000000
+Bekasi,Harapan Indah,84,65,2,2,2,1,1100000000
+Bekasi,Grand Wisata,200,400,5,5,2,2,4099999999
+Tangerang,BSD,197,220,2,2,2,2,3700000000
+Tangerang,Alam Sutera,211,180,3,3,1,2,3000000000
+Tangerang,Ciledug,96,160,6,2,2,1,1700000000
+Bekasi,Kemang Pratama,75,100,3,2,2,2,1400000000
+Tangerang,Tangerang,420,510,7,5,2,4,5700000000
+Jakarta Timur,Kramat Jati,250,150,3,3,2,1,4500000000
+Depok,Cinere,420,250,5,2,1,2,2800000000
+Jakarta Selatan,Tebet,850,470,4,4,1,2,7300000000
+Tangerang,BSD City,300,235,4,4,2,2,6000000000
+Tangerang,BSD Foresta,180,128,5,4,2,1,3800000000
+Tangerang,Alam Sutera,126,231,5,3,2,2,4950000000
+Bogor,Bogor Tengah,1500,400,6,3,2,10,23000000000
+Jakarta Selatan,Cipete,470,250,3,2,2,3,11000000000
+Jakarta Selatan,Kebayoran Baru,227,200,3,2,2,2,8500000000
+Jakarta Selatan,Kemang,1070,400,5,3,1,4,19500000000
+Jakarta Selatan,Kebayoran Baru,510,300,3,2,2,6,32000000000
+Jakarta Selatan,Setiabudi,1160,400,4,3,2,10,46000000000
+Tangerang,BSD City,84,84,3,2,2,1,1620000000
+Bogor,Baranangsiang,623,365,5,5,2,3,7500000000
+Jakarta Selatan,Pasar Minggu,155,250,5,5,2,3,4000000000
+Tangerang,BSD Taman Giri Loka,300,380,5,5,2,3,8000000000
+Bogor,Cileungsi,72,97,4,3,3,1,2200000000
+Jakarta Selatan,Pejaten,320,154,6,8,1,1,6000000000
+Bekasi,Tambun Selatan,325,200,3,1,2,2,2000000000
+Bekasi,Bekasi,147,53,2,2,2,1,1490000000
+Tangerang,BSD Nusaloka,72,42,2,1,1,1,1380000000
+Tangerang,Lippo Karawaci,900,400,8,7,2,4,13500000000
+Tangerang,BSD Griya Loka,144,100,4,3,2,1,2350000000
+Depok,Cinere,432,320,5,4,2,6,4200000000
+Jakarta Selatan,Pondok Labu,148,150,6,6,2,2,3300000000
+Tangerang,BSD The Icon,112,170,5,5,2,2,2800000000
+Tangerang,BSD Taman Giri Loka,533,298,5,5,2,4,7400000000
+Jakarta Utara,Kelapa Gading,180,200,5,4,2,4,5500000000
+Depok,Cinere,240,400,6,5,2,3,4400000000
+Tangerang,BSD Pavillion Residence,208,200,4,4,2,2,3300000000
+Depok,Sawangan,128,275,3,3,3,1,2500000000
+Tangerang,BSD City,60,78,4,2,2,1,1900000000
+Depok,Cinere,377,136,5,4,2,5,3900000000
+Jakarta Selatan,Mampang,1070,1800,5,5,2,16,17000000000
+Jakarta Timur,Rawamangun,232,200,3,2,2,3,6500000000
+Jakarta Utara,Kelapa Gading,442,1100,7,6,3,3,25000000000
+Jakarta Selatan,Cipete,251,300,5,3,2,2,5800000000
+Jakarta Pusat,Menteng,612,1005,5,4,4,3,50000000000
+Jakarta Selatan,Kebayoran Baru,900,1100,5,4,2,7,89000000000
+Bogor,Jonggol,218,72,2,2,1,1,654000000
+Tangerang,BSD,165,238,3,3,2,2,3700000000
+Jakarta Utara,Kelapa Gading,160,550,8,6,4,2,7000000000
+Depok,Cinere,400,400,5,4,2,1,5200000000
+Tangerang,BSD,84,89,3,2,2,1,2100000000
+Depok,Cinere,350,300,7,5,2,3,3900000000
+Jakarta Selatan,Cilandak,200,248,5,5,2,2,6300000000
+Tangerang,BSD Kencana Loka,344,250,6,5,2,3,6300000000
+Jakarta Timur,Cijantung,732,623,8,7,2,6,9000000000
+Bogor,Baranangsiang,144,80,2,1,1,1,1500000000
+Jakarta Timur,Pulo Gadung,342,500,4,4,2,3,10000000000
+Jakarta Pusat,Sawah Besar,288,1008,2,5,5,4,11700000000
+Jakarta Timur,Cakung,336,125,3,2,1,3,2300000000
+Bogor,Ciomas,108,59,3,1,1,1,400000000
+Depok,Margonda,685,400,6,4,2,5,9000000000
+Jakarta Selatan,Cilandak,342,200,3,2,2,2,7180000000
+Tangerang,BSD,310,200,18,18,2,2,3500000000
+Tangerang,BSD,84,88,3,2,2,1,2200000000
+Tangerang,BSD,98,118,3,3,2,2,3000000000
+Tangerang,BSD Bukit Golf,801,1086,7,7,3,6,22900000000
+Tangerang,BSD Bukit Golf,1301,1301,7,9,3,8,27500000000
+Jakarta Utara,Kelapa Gading,320,400,4,4,2,2,9000000000
+Bogor,Rancamaya,84,40,2,1,2,1,1200000000
+Jakarta Utara,Pantai Indah Kapuk 2,60,119,3,2,3,1,2300000000
+Jakarta Selatan,Cipete,424,500,4,4,2,1,15000000000
+Depok,Cinere,320,360,5,4,2,4,3500000000
+Jakarta Selatan,Bangka,796,410,4,3,2,4,15100000000
+Tangerang,Alam Sutera,690,349,5,3,2,4,16000000000
+Depok,Cinere,635,500,4,3,5,4,12000000000
+Bekasi,Jaka Setia,630,450,6,5,2,3,15000000000
+Jakarta Selatan,Kebagusan,572,442,7,6,2,5,12500000000
+Jakarta Pusat,Cideng,204,245,4,3,5,1,5000000000
+Jakarta Utara,Ancol,260,260,4,4,2,4,7500000000
+Jakarta Utara,Pegangsaan,120,200,4,3,5,2,3600000000
+Bogor,Tanah Sareal,220,300,5,3,2,1,2400000000
+Jakarta Utara,Kelapa Gading,322,486,6,5,2,4,13800000000
+Jakarta Utara,Kelapa Gading,153,210,4,3,2,3,5500000000
+Jakarta Selatan,Cirendeu,72,115,4,3,2,1,2200000000
+Depok,Cinere,100,100,4,2,2,2,1950000000
+Bogor,Ciparigi,660,590,3,5,2,8,6000000000
+Depok,Cinere,90,120,3,3,2,1,1550000000
+Tangerang,BSD,90,70,2,2,2,1,1100000000
+Jakarta Barat,Citra Garden,161,92,3,3,2,2,3700000000
+Bogor,Kedung Halang,90,60,3,2,2,1,1600000000
+Tangerang,Sutera Jingga Alam Sutera,240,238,5,4,2,1,6600000000
+Bogor,Dramaga,72,36,2,1,1,1,300000000
+Tangerang,BSD Taman Provence,271,300,5,7,2,2,5750000000
+Jakarta Selatan,Pasar Minggu,100,180,5,3,2,1,7000000000
+Jakarta Selatan,Pasar Minggu,297,400,5,5,2,1,4500000000
+Depok,Cinere,173,300,5,5,5,2,2900000000
+Tangerang,Alam Sutera,280,250,4,4,2,4,6000000000
+Jakarta Selatan,Kemang,670,660,8,5,2,2,18500000000
+Jakarta Selatan,Cipete,463,310,6,4,2,4,11000000000
+Bogor,Katulampa,90,77,2,1,1,1,985000000
+Jakarta Utara,Kelapa Gading,693,900,9,6,2,4,30000000000
+Bogor,Dramaga,125,60,2,1,1,1,525000000
+Depok,Pancoran Mas,215,150,3,2,2,2,1100000000
+Bogor,Cisarua,242,170,3,2,2,3,1850000000
+Bogor,Kedungbadak,315,308,5,4,2,3,3000000000
+Jakarta Selatan,Pejaten,228,330,6,6,2,1,5500000000
+Jakarta Selatan,Pondok Indah,400,450,6,6,2,2,19900000000
+Jakarta Selatan,Lebak Bulus,415,700,9,8,2,2,8800000000
+Jakarta Pusat,Menteng,1663,3200,22,21,3,20,135000000000
+Jakarta Selatan,Pondok Indah,250,450,6,7,2,2,9000000000
+Jakarta Selatan,Kemang,400,700,6,6,2,1,17500000000
+Bogor,Tanah Sareal,230,180,3,2,5,3,1850000000
+Bogor,Cilendek Barat,545,220,3,3,5,2,4500000000
+Jakarta Timur,Cipinang,270,260,6,3,2,2,4300000000
+Jakarta Selatan,Pondok Indah,1282,700,9,9,2,4,39000000000
+Jakarta Selatan,Pondok Indah,420,998,6,6,2,6,26000000000
+Tangerang,Gading Serpong Pondok Hijau Golf,300,500,6,4,2,3,8500000000
+Depok,Gandul,772,416,8,6,2,8,8250000000
+Bogor,Bubulak,711,500,8,4,2,4,6000000000
+Jakarta Pusat,Cideng,204,245,4,3,5,1,5500000000
+Tangerang,Cikupa Citra Raya,200,176,4,3,2,2,2500000000
+Jakarta Selatan,Cipete,684,359,8,4,2,2,35000000000
+Depok,Cinere,385,130,3,2,2,2,2500000000
+Depok,Cinere,577,645,6,8,2,2,6500000000
+Depok,Gandul,1170,500,5,4,2,8,5900000000
+Jakarta Barat,Citra Garden,190,130,4,3,2,2,3700000000
+Jakarta Barat,Citra Garden,230,250,4,4,2,2,4450000000
+Jakarta Selatan,Lebak Bulus,900,500,7,3,2,2,10700000000
+Jakarta Selatan,Lebak Bulus,2976,1800,13,11,2,4,55000000000
+Tangerang,Jurumudi,90,70,2,1,1,2,900000000
+Depok,Cinere,150,250,4,2,2,2,2000000000
+Bekasi,Pondokmelati,205,380,6,4,2,3,4200000000
+Jakarta Utara,Kelapa Gading,170,300,6,5,2,1,6500000000
+Jakarta Utara,Kelapa Gading,170,300,4,4,3,2,7200000000
+Jakarta Utara,Kelapa Gading,153,300,4,4,3,2,6200000000
+Jakarta Selatan,Tebet,225,300,5,4,2,3,7700000000
+Bekasi,Summarecon Bekasi,216,386,6,5,2,3,10000000000
+Depok,Gandul,101,50,2,1,1,1,1390000000
+Jakarta Timur,Pulomas,419,350,5,5,2,3,8800000000
+Jakarta Utara,Pegangsaan,200,485,8,5,4,5,11500000000
+Jakarta Utara,Kelapa Gading,310,325,6,4,3,3,12500000000
+Bekasi,Summarecon Bekasi,162,200,4,3,2,2,3850000000
+Jakarta Utara,Sunter,418,440,3,4,2,10,11800000000
+Jakarta Utara,Sunter,305,300,4,4,5,2,8000000000
+Tangerang,Gading Serpong,136,140,4,4,2,2,3400000000
+Depok,Pangkalan Jati,2425,1000,7,6,2,9,20000000000
+Jakarta Selatan,Cipete,497,320,7,5,2,6,14000000000
+Depok,Cinere,400,300,5,5,2,4,5800000000
+Depok,Cinere,665,225,6,4,2,4,4500000000
+Bekasi,Summarecon Bekasi,119,132,4,4,2,2,2400000000
+Bogor,Babakan Madang,105,80,2,2,1,2,1300000000
+Bogor,Bojong Gede,72,126,4,2,2,1,750000000
+Jakarta Selatan,Manggarai,725,400,14,6,1,5,12000000000
+Jakarta Timur,Kota Wisata,153,166,5,5,2,2,3000000000
+Depok,Limo,289,180,3,2,1,3,2490000000
+Jakarta Selatan,Ciganjur,750,520,8,5,2,13,12500000000
+Jakarta Timur,Metland Menteng,126,160,4,3,2,2,2000000000
+Jakarta Selatan,Kemang,787,600,12,12,1,8,24000000000
+Tangerang,Alam Sutera,200,200,4,3,2,2,3500000000
+Jakarta Timur,Jatinegara,433,176,6,3,1,4,7900000000
+Jakarta Timur,Kayu Putih,513,413,6,5,2,2,13000000000
+Jakarta Selatan,Jagakarsa,200,550,6,4,2,4,13000000000
+Jakarta Timur,Jakarta Garden City,112,150,5,3,2,2,3000000000
+Jakarta Selatan,Bintaro,215,200,4,2,5,2,4000000000
+Jakarta Selatan,Ciganjur,750,520,8,5,2,12,12500000000
+Jakarta Selatan,Kemang,1000,1400,5,4,2,5,28000000000
+Jakarta Timur,Jakarta Garden City,102,115,4,3,2,1,2100000000
+Jakarta Selatan,Tebet,477,850,7,4,2,6,29000000000
+Tangerang,Gading Serpong,144,158,5,5,2,2,5000000000
+Jakarta Selatan,Kemang,177,298,3,2,3,2,5500000000
+Tangerang,Gading Serpong,156,156,4,4,2,2,4350000000
+Tangerang,Alam Sutera,136,150,3,4,2,2,2750000000
+Jakarta Utara,Kelapa Gading,153,195,6,4,5,2,4500000000
+Jakarta Utara,Kelapa Gading,198,295,5,3,2,2,5500000000
+Jakarta Utara,Kelapa Gading,102,360,4,4,2,2,3800000000
+Tangerang,Cireundeu,300,150,4,3,2,4,2950000000
+Bogor,Babakan Madang,300,250,5,4,2,2,5800000000
+Bogor,Babakan Madang,136,80,3,2,1,1,945000000
+Bogor,Babakan Madang,148,250,5,5,2,2,2500000000
+Bogor,Babakan Madang,105,200,3,2,2,2,1750000000
+Bogor,Babakan Madang,310,250,5,4,2,3,3200000000
+Bogor,Babakan Madang,90,180,5,3,2,1,1800000000
+Tangerang,BSD Puspita Loka,300,350,5,4,3,4,5850000000
+Bogor,Kota Wisata,200,332,5,5,3,3,7100000000
+Jakarta Utara,Semper,920,450,9,7,1,9,7000000000
+Bogor,Kota Wisata,72,89,3,2,2,1,1500000000
+Tangerang,BSD The Green,250,200,5,5,2,2,4950000000
+Jakarta Barat,Bojong Indah,150,240,5,4,3,6,2300000000
+Bekasi,Summarecon Bekasi,50,93,2,2,2,1,1370000000
+Bogor,Kota Wisata,128,165,5,4,2,3,3680000000
+Bekasi,Summarecon Bekasi,126,121,3,4,2,2,2250000000
+Tangerang,BSD Delatinos,228,252,4,4,2,2,3950000000
+Tangerang,BSD Foresta,128,245,4,4,2,2,3300000000
+Tangerang,BSD,314,240,5,4,2,2,5650000000
+Tangerang,Gading Serpong,162,250,6,5,2,3,3900000000
+Tangerang,BSD,94,161,4,4,5,2,3450000000
+Tangerang,BSD,66,86,3,3,2,2,2400000000
+Tangerang,BSD,180,248,5,5,2,2,5350000000
+Jakarta Selatan,Cilandak,250,170,5,3,2,2,4900000000
+Depok,Beji,565,300,11,5,2,5,4150000000
+Jakarta Selatan,Kebayoran Baru,409,317,6,3,1,4,15500000000
+Jakarta Timur,Kota Wisata,231,214,5,6,2,4,8880000000
+Jakarta Selatan,Kemang,1420,800,7,5,2,6,33000000000
+Tangerang,Alam Sutera,102,111,4,3,2,1,2300000000
+Jakarta Selatan,Lebak Bulus,87,105,4,3,2,2,3000000000
+Bogor,Legenda Wisata,106,115,3,3,2,1,1100000000
+Tangerang,BSD The Savia,84,110,5,4,2,2,1450000000
+Jakarta Utara,Pademangan,170,150,5,3,1,2,3250000000
+Bekasi,Medan Satria,126,100,4,3,2,1,1500000000
+Jakarta Utara,Pademangan,243,300,6,5,2,2,6800000000
+Tangerang,BSD Nusaloka,120,130,4,3,2,1,1970000000
+Jakarta Selatan,Bintaro,182,210,4,2,2,2,2900000000
+Depok,Cinere,423,222,6,3,2,4,4900000000
+Bekasi,Bekasi Kota,90,180,3,2,2,1,1300000000
+Tangerang,BSD,72,94,3,2,2,1,1500000000
+Tangerang,Cisauk,72,36,2,1,1,1,770000000
+Tangerang,BSD,77,144,3,2,2,1,1900000000
+Tangerang,BSD,389,340,5,3,2,4,6500000000
+Jakarta Timur,Matraman,167,168,7,6,2,2,1900000000
+Bogor,Loji,958,300,5,4,2,4,8000000000
+Jakarta Selatan,Cilandak,222,258,4,4,2,2,4950000000
+Jakarta Timur,Raffles Hills,400,349,7,5,2,4,11000000000
+Bekasi,Tarumajaya,160,48,2,1,1,1,850000000
+Jakarta Utara,Pademangan,120,360,4,5,4,4,6300000000
+Jakarta Barat,Kedoya,384,300,4,3,4,2,8189999999
+Jakarta Barat,Green garden,150,100,2,2,1,2,2750000000
+Jakarta Barat,Duri Kepa,428,200,6,2,1,4,7300000000
+Jakarta Barat,Puri Indah,140,205,3,3,2,1,4600000000
+Jakarta Barat,Green garden,200,200,4,3,2,2,3800000000
+Jakarta Barat,Kedoya,240,530,6,2,2,3,9000000000
+Jakarta Barat,Kalideres,250,450,4,4,2,3,5800000000
+Jakarta Pusat,Kemayoran,120,360,4,5,4,4,4500000000
+Jakarta Barat,Puri Indah,225,500,4,4,3,2,10000000000
+Bekasi,Tambun Utara,100,60,2,1,1,1,550000000
+Bekasi,Tambun Utara,66,42,2,1,1,1,450000000
+Tangerang,BSD,112,90,3,2,2,1,2350000000
+Tangerang,BSD Taman Giri Loka,252,340,4,3,2,3,5800000000
+Bogor,Sentul City,180,116,3,2,2,2,1320000000
+Tangerang,Alam Sutera,189,100,3,2,2,2,2000000000
+Jakarta Pusat,Gunung Sahari,80,60,3,2,5,1,2100000000
+Jakarta Selatan,Permata Hijau,956,970,9,8,2,6,45000000000
+Bogor,Kemang,290,121,3,2,2,2,550000000
+Tangerang,BSD Puspita Loka,375,420,4,5,2,2,7150000000
+Tangerang,BSD City,160,120,4,3,2,1,2770000000
+Tangerang,BSD City,180,207,5,4,2,3,4050000000
+Tangerang,BSD Nusaloka,180,207,5,4,2,3,4050000000
+Tangerang,BSD,160,120,4,3,2,1,2770000000
+Tangerang,BSD Nusaloka,120,70,2,2,1,1,1770000000
+Tangerang,BSD City,120,70,2,2,1,1,1770000000
+Jakarta Pusat,Gunung Sahari,450,400,7,5,2,4,13000000000
+Jakarta Selatan,Cilandak,105,98,5,5,3,1,3800000000
+Bogor,Babakan Madang,90,70,2,1,1,1,675000000
+Tangerang,BSD Delatinos,180,270,6,6,2,2,4700000000
+Bogor,Kota Wisata,105,130,2,2,1,1,1300000000
+Tangerang,BSD The Green,162,300,4,4,2,2,3200000000
+Jakarta Selatan,Ampera,973,1148,6,5,2,16,26500000000
+Tangerang,BSD Avani,265,220,8,4,2,2,4200000000
+Tangerang,BSD City,375,420,4,5,1,2,7150000000
+Bekasi,Cibubur,86,160,2,3,2,1,2000000000
+Bogor,Margajaya,108,220,4,4,2,1,1250000000
+Bekasi,Prima Harapan,90,66,3,2,2,1,1550000000
+Depok,Pangkalan Jati,1435,300,2,2,1,6,9990000000
+Depok,Cinere,259,260,4,3,2,2,3500000000
+Tangerang,BSD Provance Parkland,268,300,6,6,2,2,6500000000
